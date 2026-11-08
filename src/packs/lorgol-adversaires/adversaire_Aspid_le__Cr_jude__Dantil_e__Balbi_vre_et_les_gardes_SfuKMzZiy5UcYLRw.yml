@@ -1,0 +1,182 @@
+name: Aspidèle, Créjude, Dantilée, Balbièvre et les gardes
+type: adversaire
+_id: SfuKMzZiy5UcYLRw
+img: icons/svg/mystery-man.svg
+system:
+  description: quatuor d’assassins accordés
+  details: '<p>Respectivement farfadine (flûte), humain (cistre), naine (cor) et ogre (tambour), ils forment un quatuor soudé d’assassins spécialisés dans l’usage de l’accord.</p><p>Si l’une des actions réussies par une Éminence grise entraîne une perte de résilience supérieure ou égale à 5, l’un des noms est barré et l’adversité est réduite d’un point.</p><p>Dans la salle de bal, l’orchestre est séparé en deux groupes positionnés sur les balcons, auxquels on accède par des escaliers de service à l’extérieur. Tandis que des danses traditionnelles réunissent de nombreux barons, le quatuor profite de l’occasion pour prendre le contrôle des gardes et assassiner ses deux cibles, tout en occupant les contre-accords et en se dissimulant à leurs oreilles.</p><p>Des Éminences grises accordées peuvent comprendre que :</p><ul><li>1 succès : il s’agit d’une œuvre d’accord ;</li><li>2 succès : elle vise les barons et princes-marchands d’une part, et des gardes d’autre part ;</li><li>3 succès : son effet est de paralyser les premiers et pousser les seconds à les attaquer (les assassins comptent plus sur la lame de gardes de confiance que sur leur capacité à battre les contre-accords sur leur terrain) ;</li><li>4 succès : ses auteurs sont quatre musiciens infiltrés dans l’orchestre ;</li><li>5 succès : c’est principalement Louverain de Fendange et le Patriarche qui sont visés.</li></ul><p>Qu’elles maîtrisent ou pas l’accord, les Éminences grises peuvent protéger les victimes, s’attaquer aux accordés – physiquement ou magiquement (difficulté 4 par accordé) – voire profiter de la diversion pour agir à leur profit.</p><p><em>Lorgol, Cité des Mille Tours, p. 107.</em></p>'
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Aspidèle, Créjude, Dantilée, Balbièvre et les gardes
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Piccolo des brumes
+    type: action
+    _id: SxB11pUHNQnxidPo
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Aspidèle entame un trille qui tétanise sa cible. 1 cible perd 3 jetons et ne peut agir au tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.SxB11pUHNQnxidPo'
+  - name: La villanelle des saillants
+    type: action
+    _id: QSXJgWoVywds6tDC
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Créjude entraîne sa cible dans une danse irrésistible. 1 cible est contrôlée par le Psycholune durant sa prochaine action.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.QSXJgWoVywds6tDC'
+  - name: Timbale de rage
+    type: action
+    _id: lvHc40feLFL3WZoD
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La frappe de Balbièvre est méthodique et si prenante que son écho perdure et détruit l’esprit de sa cible. 1 cible perd 3 jetons par tour pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.lvHc40feLFL3WZoD'
+  - name: Quatuor
+    type: action
+    _id: ahFivDsE4iszbO7d
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La mélodie assassine s’attaque à tous les esprits alentour. Toutes les cibles perdent 3 jetons.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.ahFivDsE4iszbO7d'
+  - name: Estoc de la garde
+    type: action
+    _id: 684LorNEhrZw7hDh
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les gardes manipulés entreprennent une magistrale attaque coordonnée. 1 cible perd 5 jetons.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.684LorNEhrZw7hDh'
+  - name: L’orchestre
+    type: intrigue
+    _id: wYEEaL8lZbAaLIiH
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Les quatre accordés sont des musiciens reconnus et appréciés de leurs pairs. Une attaque des Éminences grises contre l’un d’entre eux suscitera une réaction outragée de l’orchestre, qui compte peut-être d’autres accordés – au moins jusqu’à ce que leur traîtrise soit révélée.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.wYEEaL8lZbAaLIiH'
+  - name: Le Fou
+    type: intrigue
+    _id: OZljvo6SLsQ5SdDs
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le quatuor est connu pour animer les fêtes de ce prince-marchand. Quittera-t-il précipitamment la soirée, inquiet qu’on l’accuse de l’attentat ou d’avoir déjà utilisé les talents de ces assassins ?</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.OZljvo6SLsQ5SdDs'
+  - name: Un autre contrat
+    type: intrigue
+    _id: reuSx5ck3l7geyzT
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le quatuor a une autre mission dans Lorgol. Il doit exécuter une lutine princéenne en fuite, accusée de l’empoisonnement du prince de sa cité-État d’origine. Il ignore encore qu’elle se cache dans le Brisant sous le nom d’Herbelette (voir p. 122).</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.reuSx5ck3l7geyzT'
+  - name: Un double jeu
+    type: intrigue
+    _id: NtXPElpF4qFFPXEz
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>L’un des quatre harmonistes s’intéresse à Marmielle (voir p. 118) car il compte lui dérober des indices importants dans la quête des Luciniens.</p>
+    effects: []
+    folder: null
+    sort: 900000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.NtXPElpF4qFFPXEz'
+  - name: Un mandat
+    type: intrigue
+    _id: R4cNGqgYoJPZQz0B
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Aussitôt arrêtés, les accordés seront réclamés avec force par l’ambassadeur de Janrénie, pour qu’ils répondent de crimes commis dans ce royaume… à moins qu’il s’agisse d’une façon de les exfiltrer de Lorgol pour le compte d’un puissant protecteur janrénien ?</p>
+    effects: []
+    folder: null
+    sort: 1000000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!SfuKMzZiy5UcYLRw.R4cNGqgYoJPZQz0B'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!SfuKMzZiy5UcYLRw'

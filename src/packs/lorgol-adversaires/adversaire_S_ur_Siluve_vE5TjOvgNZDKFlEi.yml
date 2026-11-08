@@ -1,0 +1,153 @@
+name: Sœur Siluve
+type: adversaire
+_id: vE5TjOvgNZDKFlEi
+img: icons/svg/mystery-man.svg
+system:
+  description: similitude, croisée, cantatrice de l’Estrellamert
+  details: <p>Sœur Siluve appartient à l’ordre d’Estrellamert – un couvent qui célèbre le verbe de saint Neuvêne. Depuis des siècles, l’Estrellamert se consacre à la Sainte Parole, répétant Ses mots en respectant à la perfection la modulation de Sa voix et Ses intonations. Leur dévotion a grandement participé à l’avènement de la cantate. Sœur Siluve a trouvé dans la croisade du père Demestre et de l’évêque de Pellier une source nouvelle d’inspiration. Elle est la voix qui lie les saints guerriers, l’interprète de leurs combats. Bien qu’elle l’ignore, Siluve est une similitude, une sirène qui a pris la place de la véritable nonne d’Estrellamert dont elle était tombée éperdument amoureuse (voir <em>Le Grimoire des Éminences</em>, p. 150).</p><p>La basilique abrite de plus comme forces armées :</p><ul><li>Des vicaires désœuvrés qui protègent la basilique et escortent parfois sœur Siluve, Formine ou le père Luctille. Ce sont des combattants aguerris qui se battent pour leur foi (individuellement, ces adversaires représentent une difficulté de 3, bien plus s’ils se coordonnent).</li><li>Des sirènes dont sœur Siluve a détourné le besoin d’attention et d’amour pour le sublimer. Grâce à l’accord, elles sont désormais esclaves de leur désir de plaire à saint Neuvêne. Ce ne sont pas des combattantes, mais elles mourront pour plaire à saint Neuvêne (individuellement, difficulté 1).</li></ul><p><em>Lorgol, Cité des Mille Tours, p. 181.</em></p>
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Sœur Siluve
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Chœur de lumière
+    type: action
+    _id: VZxYRqmQCngNxc6V
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La voix de sœur Siluve s’envole en une note impossiblement aiguë qui tétanise sa cible. Celle-ci perd 2 jetons et n’agit pas au tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.VZxYRqmQCngNxc6V'
+  - name: Cantique des vagues
+    type: action
+    _id: XJMpaNF3v4j47vmF
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Sœur Siluve coordonne ses sirènes esclaves pour engloutir les Éminences grises. Chacune perd 2 jetons.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.XJMpaNF3v4j47vmF'
+  - name: Dédale de la foi
+    type: action
+    _id: dg8co0DDSiNojnu1
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le chant de sœur Siluve entrelace des motifs aussi complexes que les vitraux-mondes du Mur de la Foi. Ses cibles s’égarent dans un labyrinthe harmonique qui provoque la perte de 2 succès à leur prochaine action.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.dg8co0DDSiNojnu1'
+  - name: Lance du héros
+    type: action
+    _id: i0ydHdrUpYpKDSiB
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La voix de sœur Siluve s’incarne telle la lance du saint achevant la tarasque. Ce chant de guerre et de terreur déchire l’esprit de sa cible qui perd 4 jetons.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.i0ydHdrUpYpKDSiB'
+  - name: La cantatrice perdue
+    type: intrigue
+    _id: XhGMQCPc4dcYkwKP
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>La véritable sœur Siluve erre, muette, amnésique et l’esprit brisé, dans le Cloaque et le port de Lorgol. Terrorisée, elle fuit ou attaque les sirènes mais ne peut s’empêcher de se jeter dans la baie d’où elle a été sauvée à plusieurs reprises par des portefaix ou des marins. Ils racontent qu’une sirène a volé sa voix pour l’enfermer dans une perle géante. Son histoire pourrait-elle remonter jusqu’aux Éminences grises ?</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.XhGMQCPc4dcYkwKP'
+  - name: Esclaves du cantique
+    type: intrigue
+    _id: rjSW8IUolL6zn4Kc
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Les sirènes de Lorgol ont signalé à de nombreuses reprises que certaines d’entre elles avaient disparu au Malehaut et autour du Grand port. Elles ignorent que leurs sœurs ont été enlevées par sœur Siluve qui les a réduites en esclavage, mais si les Éminences grises posent des questions sur des événements étranges concernant le Malehaut ou les eaux de la baie aux sirènes, elles entendront forcément parler de ces disparitions.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.rjSW8IUolL6zn4Kc'
+  - name: La énième croisade
+    type: intrigue
+    _id: v5s4FH4jm1Dr3UlI
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Sœur Siluve est réellement inspirée par l’ambition de l’évêque de Pellier et espère conduire les nonnes de l’Estrellamert à l’assaut des baronnies. Elle est convaincue que l’accord est la plus pure expression de la Parole de saint Neuvêne et qu’il imposera sa révélation aux hérétiques – lesquels se convertiront ou succomberont à Sa splendeur. Si elle survit à la chute des croisés, elle deviendra une ennemie acharnée de l’Urguemand et du Souffre-jour.</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.v5s4FH4jm1Dr3UlI'
+  - name: La révélation
+    type: intrigue
+    _id: J1zGewJBoAtR8aAH
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Même si elle n’apprécie guère les manigances complexes des propagandistes liturges, sœur Siluve admet que la Cure nécessite parfois d’emprunter des chemins détournés. Grâce à sa maîtrise de l’accord, elle a pu implanter des instructions subtiles dans l’esprit de puissants notables de Lorgol. Les échevins et les princes-marchands eux-mêmes sont-ils réellement à l’abri ?</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vE5TjOvgNZDKFlEi.J1zGewJBoAtR8aAH'
+effects: []
+folder: ulQCG10X0AGvR1VA
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!vE5TjOvgNZDKFlEi'

@@ -1,0 +1,124 @@
+name: Dal Segno
+type: adversaire
+_id: XKKOnCADhJWaPYJE
+img: icons/svg/mystery-man.svg
+system:
+  description: éminence accordée du violon
+  details: '<p>Dal Segno est une éminence grise, une accordée du violon talentueuse et réputée proche du psycholune Meruel dont elle partage la vision de l’Harmonde. Cette humaine d’une trentaine d’années paraît froide et intimidante, et il est peu probable que les Éminences grises la connaissent : elle infiltre la cour du grand alleu de Ranne, en Janrénie, et n’est revenue que récemment au collège.</p><p>Dal Segno est particulièrement séduite par le nouveau principal, Agone-spadassin, qui lui a confié la mission de suivre les Éminences grises et de ruiner leur mission. Cette tâche convient à merveille à cette éminence grise spécialisée dans la rumeur, le sous-entendu et la zizanie, qu’elle sème sans jamais s’exposer directement.</p><p>À Euphone, elle pourrait :</p><ul><li>Espionner les Éminences grises et rapporter leurs agissements aux « mauvaises personnes ».</li><li>Interpeller un membre influent d’un collège afin qu’il soit à l’agora au moment le moins opportun pour les Éminences grises, s’opposant à leurs propositions.</li><li>Semer la discorde entre Agone-alpha et Eyhide-inspirée.</li><li>Voler un objet, voire assassiner quelqu’un et laisser traîner une piste qui mène vers les Éminences grises.</li></ul><p>Psycholune, prenez garde à ne pas en faire une adversaire invincible et à ruiner gratuitement les actions des Éminences grises : elle doit être là pour leur compliquer la vie, pas pour la leur rendre impossible.</p><p>Repérer Dal Segno est une action de difficulté 5. Elle est très douée pour se fondre dans la foule et prend parfois le contrôle d’un mortel afin qu’il devienne ses yeux et ses oreilles.</p><p><em>Le palimpseste déchiré, p. 180.</em></p>'
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Dal Segno
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Pantin du violon
+    type: action
+    _id: 1mOR4NOOb41shDd4
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Dal Segno subjugue un Euphonien et s’en fait un allié qui lutte désormais contre les Éminences grises (allié difficulté 3).</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!XKKOnCADhJWaPYJE.1mOR4NOOb41shDd4'
+  - name: Stridance
+    type: action
+    _id: 09NMPqkMx4zZ3wYF
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Dal Segno enchaîne une série de pizzicatos qui forcent un mortel à danser jusqu’à l’épuisement. Une cible perd 2 jetons et passe le tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!XKKOnCADhJWaPYJE.09NMPqkMx4zZ3wYF'
+  - name: Archet mental
+    type: action
+    _id: qvGediGvqmxQVoYl
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La mélodie du violon de Dal Segno désorganise l’esprit de son public, qui est pris d’atroces migraines. Toutes les cibles perdent 2 jetons.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!XKKOnCADhJWaPYJE.qvGediGvqmxQVoYl'
+  - name: Les amants
+    type: intrigue
+    _id: Onvyiwz0e7yogNmS
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Dal Segno est une ancienne amante de Maillin. Si ce dernier a accompagné les Éminences grises à Euphone, elle sera partagée entre le ressentiment et le désir de retrouver un moment heureux de son existence. Maillin a d’excellents souvenirs de la violoniste dont il a longtemps regretté le départ en Janrénie. La protégera-t-il, ou avertira-t-il les Éminences grises lorsqu’il comprendra ses manigances ?</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!XKKOnCADhJWaPYJE.Onvyiwz0e7yogNmS'
+  - name: L’ennemie des Luciniens
+    type: intrigue
+    _id: 46j69aXpMtjIp3lD
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Dal Segno s’est débarrassée d’un orchestre lucinien qui mettait sa couverture en péril. Elle a réussi à convaincre le roi Idonias de leur rouerie, et il les a exilés de son alleu. Lupanse, un de ces Luciniens, se trouve à Euphone. La reconnaîtra-t-il ? Retrouvera-t-on son cadavre au pied de la tour ?</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!XKKOnCADhJWaPYJE.46j69aXpMtjIp3lD'
+  - name: La peste
+    type: intrigue
+    _id: MMIeE3FkCCrGo4Cj
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Dal Segno est proche de céder à une dissonance d’étincelle. Elle est déjà atteinte de lucite (voir p. 34) et pourrait contaminer plusieurs Euphoniens. Cette « épidémie » attirera-t-elle l’attention sur elle ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!XKKOnCADhJWaPYJE.MMIeE3FkCCrGo4Cj'
+effects: []
+folder: EXOXuuMNqt4Lns0C
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!XKKOnCADhJWaPYJE'

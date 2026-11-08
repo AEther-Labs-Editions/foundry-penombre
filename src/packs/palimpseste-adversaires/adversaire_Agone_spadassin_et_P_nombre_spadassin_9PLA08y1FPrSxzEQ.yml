@@ -1,0 +1,127 @@
+name: Agone-spadassin et Pénombre-spadassin
+type: adversaire
+_id: 9PLA08y1FPrSxzEQ
+img: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/agone_spadassin.webp
+system:
+  description: monarques des ronces et du crépuscule
+  details: <p>Les actions marquées (A) sont celles d’Agone, celles marquées (P) celles de Pénombre.</p><p>Tout protagoniste combattant aux côtés des Éminences grises est un élément avantageux dans cette confrontation, pour chaque action. À l’opposé, tout allié d’un adversaire est un élément désavantageux.</p><p><em>Le palimpseste déchiré, p. 188.</em></p>
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: nuit
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Agone-spadassin et Pénombre-spadassin
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/tokens/agone_spadassin_token.webp
+items:
+  - name: La botte de Rochronde (A)
+    type: action
+    _id: qRavOluo1HiBoWfU
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Agone fait mine de trébucher, mais sa rapière traverse le corps de son adversaire. Une cible perd 5 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.qRavOluo1HiBoWfU'
+  - name: Le fléau des âmes (P)
+    type: action
+    _id: r9RKuzc0aOqzB1S0
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Pénombre se projette par télépathie dans l’esprit de son adversaire et le ravage de cauchemars. Une cible perd 3 jetons et 3 succès sur sa prochaine action.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.r9RKuzc0aOqzB1S0'
+  - name: Les lames du traître (A)
+    type: action
+    _id: tcgRJv4sqBGsRDH7
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Agone tourbillonne et sa rapière frappe tous azimuts, laissant dans l’air des traces ténébreuses de son fil tranchant. Toutes les cibles proches ou devenant proches au tour suivant perdent 3 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.tcgRJv4sqBGsRDH7'
+  - name: Le baiser de la rapière (P)
+    type: action
+    _id: 7oFkbSQXIc59TvUm
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Pénombre impose sa volonté à un adversaire. Une cible confie ses 2 prochaines actions au Psycholune.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.7oFkbSQXIc59TvUm'
+  - name: La peste soit de la nuit (A/P)
+    type: action
+    _id: L87fDxDpJHImu8VU
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Des ronces traîtresses émergent des ombres et du sol dans l’espace proche, suivant les mouvements d’Agone (ou Pénombre). Toutes les cibles qui se retrouvent prises dans leurs épines suintantes perdent 2 jetons par tour pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.L87fDxDpJHImu8VU'
+  - name: L’éminence grise machiavélique
+    type: action
+    _id: wdAWDs51h8XlRHXo
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Pénombre s’incarne en une femme à la peau laiteuse et aux cheveux noirs dissimulée derrière une large houppelande d’ombres liquides parcourue de ronces démoniaques. Elle devient un nouvel adversaire autonome (adversité 5, résilience 25) qui peut utiliser toutes les actions adverses (P) ci-dessus. Agone continue le combat mais ne peut plus utiliser que les actions (A) ci-dessus. Chaque Éminence grise doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de la nuit.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9PLA08y1FPrSxzEQ.wdAWDs51h8XlRHXo'
+effects: []
+folder: G2i8WJ0JFfjmm7k9
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!9PLA08y1FPrSxzEQ'

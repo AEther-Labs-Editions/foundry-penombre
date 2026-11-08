@@ -1,0 +1,127 @@
+name: Princes-marchands - Images
+_id: QKYt2KXCUf7g4c2I
+pages:
+  - sort: 100000
+    name: Le Fou
+    type: image
+    _id: FzKGqsDyyVnPg8mV
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Fou
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/le_fou.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!QKYt2KXCUf7g4c2I.FzKGqsDyyVnPg8mV'
+  - sort: 200000
+    name: La Poétesse
+    type: image
+    _id: 0QUOG4zkdaMsaoCt
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La Poétesse
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/la_poetesse.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!QKYt2KXCUf7g4c2I.0QUOG4zkdaMsaoCt'
+  - sort: 300000
+    name: L’Altesse
+    type: image
+    _id: TpvI4x4ZfHDRUiw7
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: L’Altesse
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/l_altesse.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!QKYt2KXCUf7g4c2I.TpvI4x4ZfHDRUiw7'
+  - sort: 400000
+    name: L’Effrontée
+    type: image
+    _id: 7Dr7ekYzWYbSTxCG
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: L’Effrontée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/l_effrontee.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!QKYt2KXCUf7g4c2I.7Dr7ekYzWYbSTxCG'
+  - sort: 500000
+    name: Le Lettré
+    type: image
+    _id: X6t1Q0HKyXmxPlEW
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Lettré
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/le_lettre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!QKYt2KXCUf7g4c2I.X6t1Q0HKyXmxPlEW'
+folder: ao90V4KHVqk93Fod
+categories: []
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!QKYt2KXCUf7g4c2I'

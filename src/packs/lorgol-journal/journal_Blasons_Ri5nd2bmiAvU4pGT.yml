@@ -1,0 +1,435 @@
+name: Blasons
+_id: Ri5nd2bmiAvU4pGT
+pages:
+  - sort: 100000
+    name: Artebrise (Albedon d’Artebrise)
+    type: image
+    _id: l1pf6BA7fvZKUKoe
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Artebrise (Albedon d’Artebrise)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/artebrise.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.l1pf6BA7fvZKUKoe'
+  - sort: 200000
+    name: Assiriance (Acérain d’Assiriance)
+    type: image
+    _id: 8I59JnuGn8gHm11J
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Assiriance (Acérain d’Assiriance)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/assiriance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.8I59JnuGn8gHm11J'
+  - sort: 300000
+    name: Embrumes (Litiol d’Embrumes)
+    type: image
+    _id: 52epTcNYWYVssijY
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Embrumes (Litiol d’Embrumes)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/embrumes.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.52epTcNYWYVssijY'
+  - sort: 400000
+    name: Émelgance (Abelain d’Émelgance)
+    type: image
+    _id: fmEDj7KSwuRYeNwJ
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Émelgance (Abelain d’Émelgance)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/emelgance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.fmEDj7KSwuRYeNwJ'
+  - sort: 500000
+    name: Essargue (Silice des Asprets)
+    type: image
+    _id: dPu9vdVUwE8h8OOH
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Essargue (Silice des Asprets)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/essargue.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.dPu9vdVUwE8h8OOH'
+  - sort: 600000
+    name: Faërens (Lia de Faërens)
+    type: image
+    _id: IJdUBDLn2TPk2OfC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Faërens (Lia de Faërens)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/faerens.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.IJdUBDLn2TPk2OfC'
+  - sort: 700000
+    name: Fendange (Louverain de Fendange)
+    type: image
+    _id: gv59cTY7yLH394zF
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Fendange (Louverain de Fendange)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/fendange.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.gv59cTY7yLH394zF'
+  - sort: 800000
+    name: Fonstrige (Lil Teriange de Fonstrige)
+    type: image
+    _id: VifxCB9stwW0nEWj
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Fonstrige (Lil Teriange de Fonstrige)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/fonstrige.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.VifxCB9stwW0nEWj'
+  - sort: 900000
+    name: Frimaspre (Ambre de Mélancols)
+    type: image
+    _id: hbvSjbdQPsa1X8G4
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Frimaspre (Ambre de Mélancols)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/frimaspre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.hbvSjbdQPsa1X8G4'
+  - sort: 1000000
+    name: Istremont (Oregane d’Istremont)
+    type: image
+    _id: wt9SuWkVivLi5TDa
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Istremont (Oregane d’Istremont)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/istremont.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.wt9SuWkVivLi5TDa'
+  - sort: 1100000
+    name: Moscagne (Jan Janérasme d’Esplige)
+    type: image
+    _id: YQcojCf6xoMfeBAE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Moscagne (Jan Janérasme d’Esplige)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/moscagne.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.YQcojCf6xoMfeBAE'
+  - sort: 1200000
+    name: Moughende (Phénicène de Moughende)
+    type: image
+    _id: rbfoQ9IT8WIDwig2
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Moughende (Phénicène de Moughende)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/moughende.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.rbfoQ9IT8WIDwig2'
+  - sort: 1300000
+    name: Nivolte (Gram du Crestoile)
+    type: image
+    _id: fgoEx2QEaJUmdcGP
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Nivolte (Gram du Crestoile)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/nivolte.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.fgoEx2QEaJUmdcGP'
+  - sort: 1400000
+    name: Olgard (Cyriaque Steyr d’Olgard)
+    type: image
+    _id: OymCIrCnJFA08rFi
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Olgard (Cyriaque Steyr d’Olgard)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/olgard.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.OymCIrCnJFA08rFi'
+  - sort: 1500000
+    name: Ombernacre (Sisselange d’Ombernacre)
+    type: image
+    _id: 3JN72dV420tvxezK
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ombernacre (Sisselange d’Ombernacre)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/ombernacre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.3JN72dV420tvxezK'
+  - sort: 1600000
+    name: Pennsaline (Ekam Lilouvrène des Cinq Falaises)
+    type: image
+    _id: DssmK1spWcCSqUWm
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Pennsaline (Ekam Lilouvrène des Cinq Falaises)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/pennsaline.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.DssmK1spWcCSqUWm'
+  - sort: 1700000
+    name: Rochronde (Ewelf de Rochronde)
+    type: image
+    _id: QBB3w38jYvQhfjRo
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Rochronde (Ewelf de Rochronde)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.QBB3w38jYvQhfjRo'
+  - sort: 1800000
+    name: Premier baron (marqueur)
+    type: image
+    _id: OdqeBbK2u9vYuDWR
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Premier baron (marqueur)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/premier_baron.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.OdqeBbK2u9vYuDWR'
+  - sort: 1900000
+    name: Tour de vote (marqueur)
+    type: image
+    _id: C47mD4xCU4gFzbTq
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Tour de vote (marqueur)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/blasons/marqueur_de_tour.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!Ri5nd2bmiAvU4pGT.C47mD4xCU4gFzbTq'
+folder: ao90V4KHVqk93Fod
+categories: []
+sort: 400000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!Ri5nd2bmiAvU4pGT'

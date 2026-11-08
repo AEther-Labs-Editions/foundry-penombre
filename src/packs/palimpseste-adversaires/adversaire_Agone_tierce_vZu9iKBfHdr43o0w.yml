@@ -1,0 +1,97 @@
+name: Agone-tierce
+type: adversaire
+_id: vZu9iKBfHdr43o0w
+img: icons/svg/mystery-man.svg
+system:
+  description: scribe d’Instance en mal d’existence
+  details: '<p><strong>Difficulté globale : 20</strong></p><p>Tout protagoniste combattant aux côtés des Éminences grises est un élément avantageux dans cette confrontation, pour chaque action. À l’opposé, tout allié d’un adversaire est un élément désavantageux.</p><p>Vaincre Agone-tierce ne le fait pas disparaître des autres actes.</p><p><em>Le palimpseste déchiré, p. 187.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Agone-tierce
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: La jeunesse, ce fléau
+    type: action
+    _id: yFRsFG8sxKyWRGIS
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Avec une vivacité surprenante, Agone balaie ses opposants. Toutes les cibles perdent 2 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!vZu9iKBfHdr43o0w.yFRsFG8sxKyWRGIS'
+  - name: À moi, mes compagnons !
+    type: action
+    _id: Ue5KKPvNbmLttYK6
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Aigrelame ou Arbassin se joint à Agone et attaque ses cibles avec lui. Carreaux d’arbalète tombés des toits, coups de dague surgissant des ombres… Toutes les cibles perdent 1 jeton par tour pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vZu9iKBfHdr43o0w.Ue5KKPvNbmLttYK6'
+  - name: Ça ne s’est pas passé comme ça
+    type: action
+    _id: 2Yqw5hvNogqBeXkn
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Tout ce qui est advenu depuis le début du tour est annulé – sauf les jetons dépensés. Au prochain tour, la désorientation impose un élément désavantageux pour toute action dirigée contre Agone-tierce.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vZu9iKBfHdr43o0w.2Yqw5hvNogqBeXkn'
+  - name: Dommage !
+    type: action
+    _id: BIcaQFumbW9UT0iY
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Agone influence le récit et modifie un élément – une cible n’a plus d’arme, son instrument s’est brisé, son danseur est blessé… Jusqu’à la fin de l’affrontement, un pré-requis de magie manque, ou un atout est inutilisable.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!vZu9iKBfHdr43o0w.BIcaQFumbW9UT0iY'
+effects: []
+folder: G2i8WJ0JFfjmm7k9
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!vZu9iKBfHdr43o0w'

@@ -1,0 +1,215 @@
+name: Bestiaire
+_id: aPTcP7xPMqJKLOFj
+pages:
+  - sort: 100000
+    name: Démons
+    type: image
+    _id: 9zvcRIRRTycoAJ3t
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Démons
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/demons.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.9zvcRIRRTycoAJ3t'
+  - sort: 200000
+    name: La Frondeuse
+    type: image
+    _id: Tjf1CTyL753SiFV6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La Frondeuse
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/la_frondeuse.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.Tjf1CTyL753SiFV6'
+  - sort: 300000
+    name: Génie
+    type: image
+    _id: A7VrYvS2xIjvCKg3
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Génie
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/genie.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.A7VrYvS2xIjvCKg3'
+  - sort: 400000
+    name: Homoncule
+    type: image
+    _id: jDs3w1OWPlTPtEW8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Homoncule
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/homoncule.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.jDs3w1OWPlTPtEW8'
+  - sort: 500000
+    name: Lilith et Pan
+    type: image
+    _id: TrBck3sBPKfUFQDc
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Lilith et Pan
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/lilith_et_pan.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.TrBck3sBPKfUFQDc'
+  - sort: 600000
+    name: Pégase
+    type: image
+    _id: u0OuykNSwPQ19hH4
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Pégase
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/pegase.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.u0OuykNSwPQ19hH4'
+  - sort: 700000
+    name: Phénix
+    type: image
+    _id: auF2L4CFGGR3Rmr8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Phénix
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/phenix.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.auF2L4CFGGR3Rmr8'
+  - sort: 800000
+    name: Songe
+    type: image
+    _id: iHwcrHCexn0XVlM4
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Songe
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/songe.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.iHwcrHCexn0XVlM4'
+  - sort: 900000
+    name: Tarasque
+    type: image
+    _id: BhzAtNZCuSLFAJYB
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Tarasque
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/tarasque.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!aPTcP7xPMqJKLOFj.BhzAtNZCuSLFAJYB'
+folder: null
+categories: []
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!aPTcP7xPMqJKLOFj'

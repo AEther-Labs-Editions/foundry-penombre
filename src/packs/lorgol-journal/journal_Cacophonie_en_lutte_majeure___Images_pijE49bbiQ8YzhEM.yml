@@ -1,0 +1,171 @@
+name: Cacophonie en lutte majeure - Images
+_id: pijE49bbiQ8YzhEM
+pages:
+  - sort: 100000
+    name: Le Brisant au soleil
+    type: image
+    _id: HPk92CjuN9eDBmKc
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant au soleil
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant_au_soleil.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.HPk92CjuN9eDBmKc'
+  - sort: 200000
+    name: La salle des Preux
+    type: image
+    _id: 6wLfOfuaOTGc4kpp
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La salle des Preux
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/la_salle_des_preux.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.6wLfOfuaOTGc4kpp'
+  - sort: 300000
+    name: Plan de la grande galerie
+    type: image
+    _id: AyAMCFcBhAtgKlqu
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Plan de la grande galerie
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/plan_de_la_grande_galerie.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.AyAMCFcBhAtgKlqu'
+  - sort: 400000
+    name: Le Brisant
+    type: image
+    _id: KbjP7GfuOBcCmlO6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.KbjP7GfuOBcCmlO6'
+  - sort: 500000
+    name: Le Brisant, avec légende
+    type: image
+    _id: tjC4KFfuEeVcQ1EC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant, avec légende
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant_legende.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.tjC4KFfuEeVcQ1EC'
+  - sort: 600000
+    name: La tapisserie
+    type: image
+    _id: GUqWYVo0r10evNFP
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La tapisserie
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/la_tapisserie.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.GUqWYVo0r10evNFP'
+  - sort: 700000
+    name: Le jeu des barons
+    type: image
+    _id: FEOqOX03YANVou3C
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le jeu des barons
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_jeu_des_barons.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!pijE49bbiQ8YzhEM.FEOqOX03YANVou3C'
+folder: nT8cLBXOKUtx36kP
+categories: []
+sort: 700000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!pijE49bbiQ8YzhEM'

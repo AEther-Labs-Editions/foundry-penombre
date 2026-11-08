@@ -1,0 +1,197 @@
+name: Le Griot
+type: adversaire
+_id: 37Az5CaWXMjfRI0i
+img: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/le_griot.webp
+system:
+  description: maître des entrelacs, passeur, accordé et agent d’Instance
+  details: <p>Affronter le Griot est presque impossible. Il peut passer d’un entrelacs à un autre, voire quitter l’Harmonde pour un méandre. Mais qui sait ? Les Éminences grises trouveront peut-être un moyen de préserver les cahiers gris tout en abattant cet adversaire redoutable.</p><p>Le Griot est un personnage trouble, un idéaliste ambitieux qui agit pour une cause et non par intérêt personnel. Il n’a rien contre le collège ou Lorgol mais, comme tant de minotaures, il partage la souffrance de la Bête. Le Griot n’est pas condamné à être un ennemi des Éminences grises. Les circonstances l’ont placé comme adversaire mais, en eux-mêmes, les cahiers gris l’intéressent peu. Le Griot pourrait donc devenir un partenaire solide, voire un allié, car il est fiable et respecte la parole donnée.</p><p><em>Le palimpseste déchiré, p. 152-153.</em></p>
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: esprit
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Le Griot
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/tokens/le_griot_token.webp
+items:
+  - name: Prison mentale
+    type: action
+    _id: zRigYdUDQR4rDEbg
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le Griot pince quelques cordes de sa kora ou griffe l’air de sa quenouille, ce qui égare sa cible dans un labyrinthe mental. Une cible perd 3 jetons conscience et est incapable d’agir tant qu’elle ne trouve pas une issue au labyrinthe, ce qui implique de réussir une action d’esprit de difficulté 3. Tout stimulus extérieur suffisamment douloureux (perte supplémentaire de 2 jetons) la libère instantanément.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!37Az5CaWXMjfRI0i.zRigYdUDQR4rDEbg'
+  - name: Perspectives des entrelacs
+    type: action
+    _id: kquEBPNKIWQf6qBv
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les cordes de la kora ou les mouvements de la quenouille altèrent les perceptions de la cible qui devine, sans pouvoir les appréhender, les vertigineuses perspectives des échancrures. Une cible perd 1 jeton par tour et 1 action par tour pendant 5 tours.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.kquEBPNKIWQf6qBv'
+  - name: Détramage
+    type: action
+    _id: ndtaHNB6XbhzHFQW
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La mélodie de la kora arrache l’esprit des cibles à leur corps, créant une douleur spirituelle insupportable. Toutes les cibles perdent 3 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.ndtaHNB6XbhzHFQW'
+  - name: Serment des lacis
+    type: action
+    _id: LVgGazlXD0bjW759
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le Griot ouvre un passage par lequel se glisse l’un de ses alliés, un minotaure en armes qui donnerait sa vie pour le maître des entrelacs (allié, difficulté 5).</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.LVgGazlXD0bjW759'
+  - name: Glissement
+    type: action
+    _id: tRIhv6DLdqOTJbMy
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le Griot déchire l’entrelacs pour se glisser dans un autre labyrinthe. La rupture du réel blesse toutes les cibles qui se répartissent une perte de 5 jetons conscience tandis que le Griot passe dans l’espace lointain. Il est possible de le poursuivre.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.tRIhv6DLdqOTJbMy'
+  - name: Déchirure du palimpseste
+    type: action
+    _id: p2WvqAFwityK4HH3
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Inconsciemment, le Griot glisse, avec tous les mortels qui l’entourent, dans une version qui réécrit la scène de sa défaite. Toutes les cibles perdent 5 jetons dans le processus mais réactivent les jetons dépensés au cours de ce tour. Tous les effets persistants (invocation d’allié, bouclier, etc.) sont annulés. Chaque Éminence grise doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de l’esprit.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.p2WvqAFwityK4HH3'
+  - name: Les passeurs
+    type: intrigue
+    _id: hYZggBH3Zc5DX052
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le Griot est un « collet », un passeur renégat recherché par la Courroie pour avoir renié ses engagements et utilisé son savoir pour kidnapper et rançonner. Les passeurs ignorent son projet d’unification des labyrinthes pour libérer la Bête. Seraient-ils sensibles à cet idéal ou redoubleraient-ils d’ardeur à traquer le Griot pour cette folie ?</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.hYZggBH3Zc5DX052'
+  - name: Spirelle
+    type: intrigue
+    _id: rHDznJRirnAvcATa
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>La ravaudeuse centaure (voir <em>Le Grimoire des Éminences</em>, p. 286) a quitté la capitale depuis des années, mais les Lorgoliens entretiennent à l’orée du Dédale un petit temple orné de cornes coupées – celles de simples vaches, ou de minotaures ? Son culte a suscité une attention renouvelée ces derniers mois à cause des disparitions attribuées aux entrelacs et au Griot. Et si la ravaudeuse revenait ?</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.rHDznJRirnAvcATa'
+  - name: Le prévôt
+    type: intrigue
+    _id: j9j7cJ3tmZkgKbN0
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Tashker, dit « l’Écorché » (voir <em>Lorgol, Cité des Mille Tours</em>, p. 21), mène une vendetta personnelle contre le Griot. Beaucoup de gens imaginent que le prévôt vit l’œuvre du vagabond des lacis comme un affront personnel, un dévoiement de l’héritage des minotaures, ou quelque chose de cet ordre-là. En réalité, Tashker est terriblement séduit par la vision du Griot et il s’acharne contre les entrelacs pour mieux combattre la tentation. Il a déjà écorché deux minotaures qu’il a personnellement débusqués au cœur de leur labyrinthe, mais le maître des entrelacs lui échappe toujours.</p>
+    effects: []
+    folder: null
+    sort: 900000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.j9j7cJ3tmZkgKbN0'
+  - name: L’encre
+    type: intrigue
+    _id: 4EwkvUDzFCnlpd8y
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le Griot est fasciné par sa capacité à extraire l’encre des livres pour l’attirer dans un méandre et y créer une bibliothèque liquide. Après avoir réussi à faire plier le collège du Souffre-jour en volant ses précieux cahiers gris, il imagine s’attaquer aux advocatus diaboli en dérobant les connivences, ou aux hanses…</p>
+    effects: []
+    folder: null
+    sort: 1000000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.4EwkvUDzFCnlpd8y'
+  - name: Instance
+    type: intrigue
+    _id: gWq2MHKVbjGVtsO7
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>L’éternelle de l’esprit se sent proche du Griot. Sa théorie sur la réunification des labyrinthes minotaurins pour entrevoir et comprendre la psyché de la Bête fait terriblement écho à la nature des méandres et à ce qu’on pourrait attendre de leur réunion. De plus, le Griot est un passeur et, même renégat, il a ses entrées dans une organisation précisément versée dans cette entreprise… Et si Instance utilisait le vagabond des lacis pour infiltrer les ravaudeurs et « recoller » le Centresprit ?</p>
+    effects: []
+    folder: null
+    sort: 1100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!37Az5CaWXMjfRI0i.gWq2MHKVbjGVtsO7'
+effects: []
+folder: ucNAfPGOckspQfyq
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!37Az5CaWXMjfRI0i'

@@ -1,0 +1,153 @@
+name: Cliomance
+type: adversaire
+_id: tcVepqLdynPqKsiW
+img: icons/svg/mystery-man.svg
+system:
+  description: historienne et harmoniste machiavélique
+  details: '<p>Lorgolienne d’origine assez modeste, Cliomance a toujours fait preuve d’ambition, d’astuce et d’audace. Passionnée par la littérature et l’histoire, sa mémoire phénoménale, sa clarté d’esprit et sa grande force de travail lui ont permis de briller comme élève de l’école du Sablier – puis comme professeure. Elle a su se faire remarquer par le Lettré et surtout par l’Altesse, qui en a fait sa protégée. Outre son savoir et son sens de l’intrigue, Cliomance a aussi étudié l’art ancien de la geste. Machiavélique et sans scrupules, elle fait preuve d’une remarquable efficacité.</p><p>Dans la trentaine, le visage ovale et les cheveux châtains, elle paraît discrète mais ses yeux, ni gris ni verts, semblent plongés dans des visions lointaines. Grâce à la geste, elle prend fréquemment l’apparence correspondant à une autre époque de sa vie : de la petite fille timide à la vieillarde chenue. Il faut l’avoir déjà vue plusieurs fois pour le deviner (action d’étincelle de difficulté 6 ; chaque rencontre précédente est un élément avantageux). Ses apparences futures arborent toutes une grande balafre de l’oreille au menton. La trace colorée qu’elle laisse derrière elle, visible grâce au prisme, est toujours d’une teinte gris-vert, mais sa luminosité varie selon l’âge qu’elle arbore : vive dans sa jeunesse, puis de plus en plus sombre.</p><p>Ses motivations sont essentiellement égoïstes et orgueilleuses. Elle se méfie du Souffre-jour et de son envie de démocratiser la magie : garder la magie permet de garder le vrai pouvoir. Elle méprise la noblesse et admire le cynisme des hanses – les dirigeants de demain, selon elle. Pour l’heure, elle mise sur l’Altesse et fait preuve de loyauté envers elle.</p><p>Le Psycholune doit en faire une adversaire redoutable. Œuvrant d’abord dans l’ombre en ayant tout calculé, elle semble avoir toujours un coup d’avance – d’autant que, grâce à la geste, des visions du futur probable (et du passé) l’inspirent. L’avancement de l’enquête des Éminences grises l’oblige néanmoins à venir sur le terrain… où elle finira par commettre des erreurs.</p><p><strong>Des sbires vigilants.</strong> L’Altesse a mis trois vigilants de sa hanse au service de Cliomance :</p><ul><li><strong>Bégémond</strong>, cabotin et vantard, bretteur hors pair capable de prouesses acrobatiques, vainqueur des dernières Catarses ; il se pose en chef et supporte mal d’être un sous-fifre.</li><li><strong>Valatros</strong>, minotaure taciturne, d’une force brute et d’une capacité d’intimidation remarquables, fin observateur et bon tacticien, qui s’estime injustement relégué au second plan.</li><li><strong>Gredace</strong>, ancien homme de main des Bas-quartiers, tueur cruel et froid, adepte des coups dans le dos et du lancer de couteau ; l’apparence future que lui donne Cliomance est celle d’un cadavre.</li></ul><p><strong>Difficultés typiques face aux vigilants :</strong></p><ul><li>Actions héroïques : 5 (Bégémond) ; 4 (Valatros et Gredace).</li><li>Intrigues : 2 (Bégémond) ; 4 (Valatros) ; 3 (Gredace).</li><li>Actions merveilleuses : 2 (Bégémond et Valatros) ; 3 (Gredace).</li></ul><p><em>Lorgol, Cité des Mille Tours, p. 131-132.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Cliomance
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Spectres du passé
+    type: action
+    _id: 6LwaPI12G7GBSEGv
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Cliomance invoque des souvenirs agressifs liés au lieu ou aux protagonistes présents. Toutes les Éminences grises perdent 1 jeton par tour pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!tcVepqLdynPqKsiW.6LwaPI12G7GBSEGv'
+  - name: Déchirure temporelle
+    type: action
+    _id: TvDz4yO3reguAvqk
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Cliomance écartèle sa cible entre son passé et son avenir, créant des souffrances psychiques et physiques intolérables. La cible perd 4 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.TvDz4yO3reguAvqk'
+  - name: Image d’un autre temps
+    type: action
+    _id: 6Rp8cgAuqeZss7Bl
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Cliomance projette le corps de sa cible dans son lointain futur. Choquée, vieillie, cette cible perd 2 jetons et 2 succès sur sa prochaine action.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.6Rp8cgAuqeZss7Bl'
+  - name: Fuite en avant
+    type: action
+    _id: 6yXWAHoDSnpskhRW
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Cliomance triche avec le temps et s’esquive dans le futur. Elle sacrifie 4 points de résilience et consacre un tour entier à sa fuite, avant de disparaître.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.6yXWAHoDSnpskhRW'
+  - name: Clairvoyance
+    type: intrigue
+    _id: IcdPj00rYNBmgPYm
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: '<p>Cliomance voue une confiance sans faille à ses visions du passé et du futur. De son point de vue, l’avenir n’est pas incertain : ses visions seront la vérité puisqu’elle sera l’artisan de leur accomplissement ! En quoi cela lui joue-t-il des tours ? Attire-t-elle l’attention d’Instance ? (Voir <em>Le Pensoir des Psycholunes</em>)</p>'
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.IcdPj00rYNBmgPYm'
+  - name: Image d’un autre temps
+    type: intrigue
+    _id: S0SPGamKvhAIdZO4
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Cliomance excelle à se donner, à elle-même ou à ses agents, une apparence passée ou future. Propose-t-elle ses services aux Éminences ? Ces dernières rencontrent-elles d’autres connaissances ainsi grimées ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.S0SPGamKvhAIdZO4'
+  - name: Chroniqueuse du futur
+    type: intrigue
+    _id: Bl4OqFxihpkteG9G
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>À ses moments perdus, Cliomance rédige ses « mémoires », y compris sa vie future. Les Éminences grises invalideront sans doute cette version, mais ce texte « alternatif » pourrait révéler quelques secrets.</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.Bl4OqFxihpkteG9G'
+  - name: Rivalité académique
+    type: intrigue
+    _id: dnOHpxDRfeiwUVxv
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Cliomance ne fait pas l’unanimité auprès des historiens, et son assurance agace parfois. C’est le cas de Xénodore de Dyonne, un vieil ogre qui a juré de démontrer son manque de rigueur.</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!tcVepqLdynPqKsiW.dnOHpxDRfeiwUVxv'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 400000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!tcVepqLdynPqKsiW'

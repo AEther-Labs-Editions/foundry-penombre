@@ -1,0 +1,153 @@
+name: Grumeau, Cale et Panse
+type: adversaire
+_id: Zzdmk2hWKn8FL4cC
+img: icons/svg/mystery-man.svg
+system:
+  description: triogre
+  details: '<p>Les nervis que croisent les Éminences grises sont embauchés pour leurs muscles, pas pour leur capacité de réflexion. Ces trois ogres ne savent rien du « pourquoi on leur a demandé d’attaquer les Éminences grises », et se contentent d’empocher l’argent. Du vrai bon travail de dissuasion.</p><p>Les Éminences grises disposent de plusieurs moyens pour se sortir de ce mauvais pas :</p><ul><li>taper plus fort que les ogres (bon courage, mais tout est possible) ;</li><li>les convaincre d’une manière ou d’une autre de taper quelqu’un ou quelque chose d’autre (un bon gueuleton, par exemple) ;</li><li>se faire la malle. Les trois brutes ogres possèdent cependant un certain talent pour monter leurs embuscades : les Éminences grises doivent sortir de la souricière où elles font cette désagréable rencontre avant de pouvoir prendre leurs jambes à leur cou.</li></ul><p>Le groupe comprend trois ogres qui corroborent de manière désolante tous les poncifs colportés sur leur peuple : bêtes, méchants et bornés. Et très costauds.</p><ul><li><strong>Grumeau</strong> est le « cerveau » du groupe. Façon de parler. C’est malheureux à dire, mais à force que son propriétaire donne des coups pour vivre, le cerveau de Grumeau correspond assez à ce que son nom présage : un tas de petits morceaux qui perturbent le fonctionnement homogène de l’ensemble.</li><li><strong>Cale</strong> occupe un poste bien à part dans la « tactique » habituelle du groupe (encore un bien grand mot). Il se place de façon à bloquer toute retraite, ou se saisit du membre le plus menaçant pour que ses camarades le rouent de coups. Il est aussi lent de corps que d’esprit.</li><li><strong>Panse</strong> fait figure d’avorton comparé à ses deux comparses. Ne vous laissez pas induire en erreur par son nom : il n’est pas très gourmand, en revanche il est persuadé d’être très futé. Oui. Il « panse » donc il est. Quoi, il ne sait pas, mais… passons.</li></ul><p><em>Lorgol, Cité des Mille Tours, p. 79.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Grumeau, Cale et Panse
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Tarte aux phalanges
+    type: action
+    _id: Pw5vD8pAsVkRhTO0
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Quand on y a goûté, on est calé pour un moment et on part faire la sieste pour digérer. 1 cible perd 4 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.Pw5vD8pAsVkRhTO0'
+  - name: Craquements sinistres
+    type: action
+    _id: WG64TEnNLKmDAl9i
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Des fois, pas besoin de taper. Suffit de faire craquer ses doigts et de montrer les crocs. Toutes les cibles perdent 1 jeton conscience et 1 succès sur leur action suivante.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.WG64TEnNLKmDAl9i'
+  - name: Tu restes pas ?
+    type: action
+    _id: 8Av5kNhqjg135Kxp
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Comment résister, quand c’est si gentiment demandé et qu’une main lourde comme une table s’abat sur votre épaule ? 1 cible perd 2 jetons conscience et 2 succès sur son action suivante.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.8Av5kNhqjg135Kxp'
+  - name: Incontournables
+    type: action
+    _id: yrDCyfGXbca6LHXE
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les ogres prennent vraiment une place folle. Ils n’ont pas grossi depuis tout à l’heure ? Et cette odeur ! Toutes les cibles proches pâtissent d’un élément désavantageux tant qu’elles ne réussissent pas à s’éloigner (difficulté 4).</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.yrDCyfGXbca6LHXE'
+  - name: Les suspects habituels
+    type: intrigue
+    _id: G5cO7KQDcjfK9uIo
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Les trois ogres ont à leur actif nombre de mauvais coups, même lorsqu’ils n’ont pas été impliqués (quand on a besoin d’un bouc émissaire ou de dénoncer quelqu’un, ils font toujours l’affaire). Leur proposer de les disculper d’une accusation qui les poursuit peut fournir un début d’accord.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.G5cO7KQDcjfK9uIo'
+  - name: T’as dit quoi ?
+    type: intrigue
+    _id: LFLkFNW3kILeURlo
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Bêtes comme des briques et méchants comme des teignes, les membres du trio ne brillent pas par leur cohésion. Ils restent ensemble car personne d’autre ne veut d’eux, et les anecdotes où ils se sont chamaillés jusqu’à oublier ce pour quoi ils étaient embauchés pullulent. Diviser pour mieux filer ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.LFLkFNW3kILeURlo'
+  - name: Corruptibles
+    type: intrigue
+    _id: cZpHpaaENwlq1iBt
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Contre monnaie sonnante et trébuchante, ces trois-là peuvent oublier de cogner leurs cibles. Il faut cependant y mettre le prix, car ils ont une réputation à tenir (première nouvelle).</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.cZpHpaaENwlq1iBt'
+  - name: Retraite dorée
+    type: intrigue
+    _id: hXctEBA5xZdr4qhX
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Cogner des gens, c’est rigolo, mais souvent, les gens cognent en retour, et ça c’est moins marrant. Et puis, c’est une vie d’itinérance et d’incertitude… Bon, les ogres le résument à « on n’a pas d’chez nous ». Quiconque leur proposerait un emploi fixe où le trio serait logé, nourri (oups) et pourquoi pas blanchi, aurait leur écoute attentive. Voire leur collaboration.</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Zzdmk2hWKn8FL4cC.hXctEBA5xZdr4qhX'
+effects: []
+folder: fUvliA98LUnfj0UM
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!Zzdmk2hWKn8FL4cC'

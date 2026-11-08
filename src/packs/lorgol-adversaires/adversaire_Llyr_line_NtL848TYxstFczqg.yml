@@ -1,0 +1,153 @@
+name: Llyréline
+type: adversaire
+_id: NtL848TYxstFczqg
+img: icons/svg/mystery-man.svg
+system:
+  description: sirène désincarnée et ensorceleuse
+  details: '<p>Originaire de l’Enclave boucanière, Llyréline a trouvé à Lorgol un refuge : un emploi dans les arsenaux du Lettré (voir p. 16), quelques amies dans la baie, quelques amants sur le port. Posée, sérieuse, discrète, elle n’abuse guère de l’aura enchanteresse qui charme immédiatement ses interlocuteurs. Son visage est constellé de « grains de beauté » étincelants, comme s’il avait été éclaboussé par des gouttelettes d’or en fusion – le seul métal échappant à la métamorphose des sirènes. Une spécificité qui ajoute à son charme mais qui la rend très reconnaissable.</p><p>Une forme d’idylle – respectueuse, délicate et platonique – s’est nouée entre elle et le Lettré. Lorsque Cliomance rechercha une sirène capable d’influencer des barons, le Lettré lui confia cette mission secrète. Elle s’y consacre avec abnégation pour complaire au prince-marchand. Son rôle consiste à :</p><ul><li>abandonner son esprit à l’élixir d’ouvrêve mêlé à l’eau de la langueur « l’Ode aux Songes », pour s’y insinuer dans les rêveries des clients ;</li><li>s’imposer dans celles des barons qui visitent l’établissement et les charmer pour susciter leur désir viscéral de la retrouver, notamment lorsqu’ils entendront la Cacophonie n<sup>o</sup> 17 ;</li><li>une fois ceux-ci attirés dans le méandre inspiré par la tapisserie, jouer le rôle de Dercétis pour les pousser à suivre aveuglément Artebrise (Albedon se confondant avec la figure de son ancêtre Aigurian).</li></ul><p>L’esprit de la sirène est désormais déconnecté du monde matériel. Diffracté, il vogue de rêveries en méandre. Llyréline a perdu la notion du temps et de sa continuité, et se concentre sur sa mission : charmer les barons chaque fois qu’ils se manifestent dans le méandre et les pousser dans les bras d’Artebrise. Sa seule motivation est d’accomplir les désirs du Lettré.</p><p>Les Éminences grises ne sont pas condamnées à combattre Llyréline, mais la rallier à leur cause est difficile. La difficulté des actions des Éminences grises allant dans ce sens est de 10, sauf si elles prouvent qu’elles sont mandatées par le Lettré (dans ce cas, difficulté 4). De plus, être accompagnées par Fardigan, Scilience, Gréjoire ou Arkhendjil constitue pour chacun un élément avantageux. De même si elles lui révèlent qu’elle sera sacrifiée et que son esprit ne réintégrera jamais son corps.</p><p><em>Lorgol, Cité des Mille Tours, p. 140-141.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Llyréline
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: L’ode aux songes
+    type: action
+    _id: ASW0xEnFEhDMzuxw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Llyréline danse et chacun de ses gestes est un envoûtement. Sa cible, séduite, cherche à tout prix à protéger la sirène au tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!NtL848TYxstFczqg.ASW0xEnFEhDMzuxw'
+  - name: Fluide comme un rêve
+    type: action
+    _id: mhzvULEQzfNDQnp1
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Llyréline esquive une attaque physique ou magique, à concurrence de 4 succès.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.mhzvULEQzfNDQnp1'
+  - name: Sans voix
+    type: action
+    _id: JDWdrfNk5JIikWdA
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Llyréline chante et ses cibles en restent sans voix – pour un tour. Elles perdent également 1 jeton.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.JDWdrfNk5JIikWdA'
+  - name: Cœurs brisés
+    type: action
+    _id: orKR14tNsAYvxcuC
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La tristesse de Llyréline, blessée par ses adversaires, les heurte de plein fouet. Leur sacrilège leur brise le cœur. Toutes les cibles perdent 2 jetons.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.orKR14tNsAYvxcuC'
+  - name: La baronne
+    type: intrigue
+    _id: danEIcnqt0d7gTcK
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Llyréline est une amie de Lia de Faërens. Si les Éminences grises travaillent à la faire élire, il leur sera plus facile de rallier Llyréline à leur cause.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.danEIcnqt0d7gTcK'
+  - name: L’amoureuse désemparée
+    type: intrigue
+    _id: 7ObVrnf0nFowQrjn
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Lumigne, une lutine qui travaillait à l’Arsenal, mène son enquête pour retrouver l’amour de sa vie – Llyréline. Elle sait qu’elle est en danger et qu’elle s’est mêlée des affaires des barons qui fréquentent l’Ode aux Songes. Désemparée, elle peut brouiller les pistes pour protéger son amour, ou au contraire devenir une alliée des Éminences grises capable de les aiguiller.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.7ObVrnf0nFowQrjn'
+  - name: Faux-fuyant
+    type: intrigue
+    _id: S70ai7hF2DPlY4uG
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Llyréline a autrefois refusé de rejoindre les sept sirènes qui entourent la Poétesse (voir p. 14). Partagée entre pardon et rancœur, la princesse-marchande n’en restera pas là… d’autant que Llyréline en sait trop.</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.S70ai7hF2DPlY4uG'
+  - name: Songe éternel
+    type: intrigue
+    _id: YZTQkk1Mio7BSsMX
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Llyréline est peut-être très heureuse de sa situation. En renonçant à son corps, elle existe dans un méandre qui lui permet d’échapper aux destins des écumes et touche les âmes les plus romantiques de Lorgol… à condition de pouvoir continuer à exister dans l’eau de la langueur. Les Éminences grises pourraient-elles assurer sa survie ?</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!NtL848TYxstFczqg.YZTQkk1Mio7BSsMX'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 600000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!NtL848TYxstFczqg'

@@ -1,0 +1,182 @@
+name: Le manoir de Rochronde
+type: adversaire
+_id: awGnTe443SB0Bkll
+img: icons/svg/mystery-man.svg
+system:
+  description: sa vue, son église, ses gardes et ses vicaires
+  details: '<p><strong>Difficulté globale : 25</strong></p><ul><li>Forcer une porte ou une fenêtre : 2.</li><li>Tromper la vigilance d’un garde, ou le vaincre en combat : 2.</li><li>Se défaire d’un chevalier ou d’un vicaire : 3.</li><li>Vaincre le capitaine des gardes : 5.</li></ul><p>Les forces liturges sont très réduites dans le manoir. L’abbé Neuvain n’a aucune compétence magique ou de combat, mais il a à son service deux vicaires expérimentés.</p><p>La garde de Mésume-traître est bien plus conséquente, elle compte huit hommes d’armes dirigés par un capitaine, une sombre brute qui manie son fléau d’armes avec une finesse déroutante (difficulté 5). Deux vassaux de Mésume-traître, des chevaliers constituant une escorte digne de son rang, logent également à l’étage.</p><p><em>Le palimpseste déchiré, p. 126.</em></p>'
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Le manoir de Rochronde
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Embuscade
+    type: action
+    _id: HqTe9AMDjRHFcFbQ
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les gardes de Rochronde connaissent parfaitement leur domaine. Ils surgissent de l’ombre ou d’une porte dérobée et infligent une perte de 3 jetons à chacune de leurs cibles.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!awGnTe443SB0Bkll.HqTe9AMDjRHFcFbQ'
+  - name: L’épée des chevaliers
+    type: action
+    _id: 1g2pbpJRdNhGU3Xf
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Ces hommes entraînés savent utiliser le manoir, ses escaliers et ses couloirs à leur avantage. Leur attaque dévastatrice inflige une perte de 5 jetons conscience à une cible.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.1g2pbpJRdNhGU3Xf'
+  - name: Le sermon du vicaire
+    type: action
+    _id: ZYeWifa4MR6AohxE
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le verbe de saint Neuvêne s’abat sur les impies comme une dague entre leurs côtes. L’un n’empêche d’ailleurs pas l’autre. Cette blessure vicieuse entraîne une perte de 1 jeton et 1 action par tour pendant 5 tours.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.ZYeWifa4MR6AohxE'
+  - name: Passage secret
+    type: action
+    _id: ISx0YBdICuxdELQg
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un adversaire tel que Mésume-traître ou le capitaine des gardes balaie ses adversaires avant de disparaître par un passage qui se referme derrière lui. Les cibles se répartissent une perte de 5 jetons ; leur adversaire s’est enfui.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.ISx0YBdICuxdELQg'
+  - name: Le fléau de Rochronde
+    type: action
+    _id: KdB8F5fEuQEgg9FG
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le capitaine est une brute vicieuse dotée d’un grand talent dans le maniement du fléau. Sonnée, sa cible perd 3 jetons et passe le tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.KdB8F5fEuQEgg9FG'
+  - name: Le danseur prisonnier
+    type: intrigue
+    _id: AsEPqrTyws01YGzN
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Mirabilis, le danseur de Pardiem, vit prisonnier de sa volière. Ancien danseur éclipsiste, il a accédé à la conscience entouré de personnages veules et mesquins. Si les Éminences grises le libèrent, elle pourraient être déçues par sa réaction… Ce Mirabilis n’a aucune raison de se montrer sympathique !</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.AsEPqrTyws01YGzN'
+  - name: Défenses élémentaires
+    type: intrigue
+    _id: c5ZoX4X87g3ma5Ai
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le manoir n’en a pas l’apparence, mais c’est une forteresse capable de résister à bien des assauts. Ses fenêtres peuvent devenir des meurtrières, ses portes se doubler de herses et les couloirs s’obstruer pour stopper l’avancée d’assaillants. Mésume-traître est capable d’activer ces défenses, mais aussi Arbassin-baron et Mésume-éminence.</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.c5ZoX4X87g3ma5Ai'
+  - name: Les secrets de l’Équerre
+    type: intrigue
+    _id: zEvXJPQ8oggBk22o
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Contrairement à son père qui détestait dépendre des nains, Mésume-traître n’a jamais manqué de payer à l’Équerre les sommes nécessaires à l’entretien des élémentäs. L’architecte du manoir « repose » dans une crypte accessible seulement depuis les geôles, ou certains passages invisibles aux non-initiés. Les profanes pensent qu’il s’agit de sa statue, mais le nain traverse là les siècles et ses pensées cajolent les élémentäs de roche.</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.zEvXJPQ8oggBk22o'
+  - name: L’aile nord
+    type: intrigue
+    _id: BwGODR8ruErTOM7G
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Ancienne et malcommode, l’aile nord a été détruite pour être remplacée par une église. Curieusement, la statue de l’architecte du manoir a perdu un bras à la même époque. Est-ce qu’une Éminence grise perspicace et sans scrupules imaginerait détruire la statue pour faire s’effondrer le manoir ? Qu’en penseront les nains de l’Équerre lorsqu’ils reviendront ?</p>
+    effects: []
+    folder: null
+    sort: 900000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.BwGODR8ruErTOM7G'
+  - name: L’éminence grise
+    type: intrigue
+    _id: fKZ9pJC9ycwHUPSO
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Héritière d’une longue tradition au manoir de Rochronde, Félive est l’échansonne de Mésume-traître… et une éminence grise. Elle a l’oreille du baron et est parfaitement intégrée dans la maisonnée. Elle ne se battra pas pour le protéger, mais les Éminences grises remarqueront peut-être cette silhouette attentive qui les espionne – et porte la marque du crépuscule. Félive est une élémentaliste compétente qui connaît presque tous les secrets du manoir.</p>
+    effects: []
+    folder: null
+    sort: 1000000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!awGnTe443SB0Bkll.fKZ9pJC9ycwHUPSO'
+effects: []
+folder: YxMzeVAxmJotfk58
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!awGnTe443SB0Bkll'

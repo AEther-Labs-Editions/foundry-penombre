@@ -1,0 +1,17 @@
+type: Actor
+folder: null
+name: Le dernier cahier gris
+color: null
+sorting: m
+_id: ucNAfPGOckspQfyq
+description: ''
+sort: 400000
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.361'
+  systemId: penombre
+  systemVersion: '#{VERSION}#'
+_key: '!folders!ucNAfPGOckspQfyq'

@@ -1,0 +1,193 @@
+name: Autorités de Lorgol - Images
+_id: ZH8jQBSG02e21tIN
+pages:
+  - sort: 100000
+    name: Magdalène Orbis, bourgmestre
+    type: image
+    _id: HrnY9ttkGDmoOL1D
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Magdalène Orbis, bourgmestre
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/magdalene_orbis.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.HrnY9ttkGDmoOL1D'
+  - sort: 200000
+    name: Aurole Frimine, le Cygne
+    type: image
+    _id: AaDGmLNg8x0EzQ5F
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Aurole Frimine, le Cygne
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/aurole_frimine.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.AaDGmLNg8x0EzQ5F'
+  - sort: 300000
+    name: Tashker l’Écorché, prévôt
+    type: image
+    _id: PnsuonZqYCI8cBeU
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Tashker l’Écorché, prévôt
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/tashker.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.PnsuonZqYCI8cBeU'
+  - sort: 400000
+    name: Jéonelle Myre, prévôte
+    type: image
+    _id: w8Oi4xG9ftAqWXW8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Jéonelle Myre, prévôte
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/jeonelle_myre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.w8Oi4xG9ftAqWXW8'
+  - sort: 500000
+    name: Derzog, prévôt
+    type: image
+    _id: pBZVHA4awsua7KA6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Derzog, prévôt
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/derzog.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.pBZVHA4awsua7KA6'
+  - sort: 600000
+    name: La capitaine Mordorine
+    type: image
+    _id: UThIdZTuInPwJkj7
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La capitaine Mordorine
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/capitaine_mordorine.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.UThIdZTuInPwJkj7'
+  - sort: 700000
+    name: Vigilants
+    type: image
+    _id: De3RHmzLpVhCgRoN
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Vigilants
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/vigilants.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.De3RHmzLpVhCgRoN'
+  - sort: 800000
+    name: Podéral d’Emnos
+    type: image
+    _id: 6WaIMbiIM7f2zkkg
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Podéral d’Emnos
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/poderal_d_emnos.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.6WaIMbiIM7f2zkkg'
+folder: ao90V4KHVqk93Fod
+categories: []
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!ZH8jQBSG02e21tIN'

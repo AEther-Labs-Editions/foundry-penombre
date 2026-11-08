@@ -1,0 +1,83 @@
+name: Fugue en écriture - Images
+_id: yBIt8amc0vMGVta1
+pages:
+  - sort: 100000
+    name: Ledrage, clerc du crépuscule
+    type: image
+    _id: xhW8EM39PR2bTTzd
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ledrage, clerc du crépuscule
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/ledrage.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!yBIt8amc0vMGVta1.xhW8EM39PR2bTTzd'
+  - sort: 200000
+    name: Sarangerel
+    type: image
+    _id: iTiciD1tuFHhDelm
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Sarangerel
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/sarangerel.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!yBIt8amc0vMGVta1.iTiciD1tuFHhDelm'
+  - sort: 300000
+    name: Théophraste
+    type: image
+    _id: k1kSADtZYKupwlt7
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Théophraste
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/theophraste.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!yBIt8amc0vMGVta1.k1kSADtZYKupwlt7'
+folder: pEZOPuD2BFHbiWMf
+categories: []
+sort: 500000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!yBIt8amc0vMGVta1'

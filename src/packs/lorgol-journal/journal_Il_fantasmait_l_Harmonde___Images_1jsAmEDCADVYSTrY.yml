@@ -1,0 +1,105 @@
+name: Il fantasmait l’Harmonde - Images
+_id: 1jsAmEDCADVYSTrY
+pages:
+  - sort: 100000
+    name: La scène de crime
+    type: image
+    _id: bHFRM9irEVmh68yE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La scène de crime
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/la_scene_de_crime.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!1jsAmEDCADVYSTrY.bHFRM9irEVmh68yE'
+  - sort: 200000
+    name: Sonjza
+    type: image
+    _id: O65zPc4Ak6qNqDF8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Sonjza
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/sonjza.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!1jsAmEDCADVYSTrY.O65zPc4Ak6qNqDF8'
+  - sort: 300000
+    name: Joleen
+    type: image
+    _id: IMuteEYvm8LSszaF
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Joleen
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/joleen.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!1jsAmEDCADVYSTrY.IMuteEYvm8LSszaF'
+  - sort: 400000
+    name: Matteo
+    type: image
+    _id: 8fQHpROm8VY3t7y9
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Matteo
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/matteo.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!1jsAmEDCADVYSTrY.8fQHpROm8VY3t7y9'
+folder: pEZOPuD2BFHbiWMf
+categories: []
+sort: 600000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!1jsAmEDCADVYSTrY'

@@ -1,0 +1,127 @@
+name: Orchal
+type: adversaire
+_id: AJKBEx2C7BMPckBg
+img: systems/penombre/assets/scenarios/lorgol/portraits/orchal.webp
+system:
+  description: vétéran et professeur obscurantiste du Souffre-jour
+  details: '<p>Le mage noir est terrifiant. Dans une sombre tour isolée de la cour des Équilibres, l’obscurantiste s’est construit un refuge où ne se rendent que les plus « valeureuses » des éminences grises. Orchal ne comprend que les rapports de force, de domination et de soumission. Ses disciples le haïssent autant qu’ils le vénèrent, et forment un réseau peu étendu – mais très puissant – qui œuvre pour la plus grande gloire du Souffre-jour.</p><p>Orchal a beaucoup contesté l’autorité d’Agone de Rochronde. Maître obscurantiste au rôle décisif pendant les guerres crépusculaires, il ne s’est soumis que par respect pour sa puissance, mais méprise sa faiblesse et son indécision. Il forme depuis vingt ans les éminences grises à la magie cryptogrammique et aspire à prendre le contrôle d’un arbre pour y établir le cœur du Cryptogramme-magicien urguemand : il a conclu un pacte avec le baron Litiol d’Embrumes, prêt à lui céder une île sur laquelle s’étend un souffre-jour. Plus que tout, il espère découvrir un moyen de soumettre à nouveau les danseurs affranchis. Si seulement il pouvait se débarrasser d’Agone…</p><p>La simple présence de l’obscurantiste éprouve les cœurs les mieux accrochés : un danseur agonise à ses côtés, l’esprit brisé, relié aux poignets du mage par des fils de marionnettes. Le sort que ce danseur distille en permanence protège l’esprit de l’obscurantiste en s’attaquant à ceux qui voudraient l’effleurer.</p><p><em>Tenter de pénétrer l’esprit d’Orchal par l’accord est une très mauvaise idée : toute Éminence grise qui utiliserait un instrument de musique en sa présence serait la cible d’une contre-attaque impitoyable.</em></p><p><strong>Intrigues.</strong> Son rôle de mentor, son statut ambigu au sein du collège, ses espoirs de se débarrasser d’Agone, sa prétention à dominer un nouveau Cryptogramme urguemand, ses expériences pour ré-asservir les danseurs affranchis, ses tractations avec Litiol pour devenir principal du souffre-jour d’Embrumes… devraient déjà bien occuper les Éminences grises !</p><p><em>Lorgol, Cité des Mille Tours, p. 168-170.</em></p>'
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: ame
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Orchal
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/lorgol/tokens/orchal_token.webp
+items:
+  - name: Portail de ténèbres
+    type: action
+    _id: Geuwq5raf62MUCiM
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Orchal ouvre un passage qui libère un démon prisonnier des étincelles de ses danseurs. Cet allié (difficulté 5) agit en même temps qu’Orchal et à son service, pour le protéger ou attaquer ses opposants.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!AJKBEx2C7BMPckBg.Geuwq5raf62MUCiM'
+  - name: Armure d’obscure
+    type: action
+    _id: 2bVm3Muq6ENg5tDr
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Nimbée d’étincelles noires, l’armure protège son porteur et blesse ceux qui la touchent. La prochaine attaque dirigée contre Orchal perd 5 succès au moment de sa résolution.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!AJKBEx2C7BMPckBg.2bVm3Muq6ENg5tDr'
+  - name: Dentelle des agonies
+    type: action
+    _id: rE7LHfsxTNzjhB6I
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le danseur voué à la protection de l’esprit d’Orchal est pris de spasmes – l’obscurantiste intensifie sa souffrance pour la transmettre. Toutes les cibles perdent 2 jetons et 2 succès au tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!AJKBEx2C7BMPckBg.rE7LHfsxTNzjhB6I'
+  - name: Comète noire
+    type: action
+    _id: 55BEAEn5ebYggMdf
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Orchal projette son danseur. Son corps se disloque en laissant une traîne d’étincelles noires qui fusent en tous sens. Toutes les cibles perdent 3 jetons.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!AJKBEx2C7BMPckBg.55BEAEn5ebYggMdf'
+  - name: Rideau
+    type: action
+    _id: iovchew44h2fLTgy
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Orchal se scarifie (perte de 5 jetons de résilience) et accorde sa souffrance à celle d’un danseur qu’il sacrifie. S’il n’est pas vaincu durant le tour suivant, il disparaît dans un tourbillon de sable noir pour réapparaître dans un refuge hors champ.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!AJKBEx2C7BMPckBg.iovchew44h2fLTgy'
+  - name: Fléau des âmes
+    type: action
+    _id: ba7HdrwFTBGuewWs
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Orchal sacrifie un danseur et jumelle son agonie avec celle des mortels alentour. Toutes les cibles perdent 5 jetons. Chaque cible doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de l’âme.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!AJKBEx2C7BMPckBg.ba7HdrwFTBGuewWs'
+effects: []
+folder: ulQCG10X0AGvR1VA
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!AJKBEx2C7BMPckBg'

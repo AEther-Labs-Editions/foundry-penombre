@@ -1,0 +1,139 @@
+name: Sarangerel
+type: adversaire
+_id: d1rxaO93jmfSGzlp
+img: systems/penombre/assets/scenarios/lorgol/portraits/sarangerel.webp
+system:
+  description: centaure, prêtresse de l’emperesse nue
+  details: <p>Centaure au pelage clair et de haute stature, Sarangerel arbore un torse nu marqué de tatouages lunaires. Elle nourrit des ambitions claires :</p><ul><li>Surprendre Lorgol pour y être accueillie avec curiosité, afin d’accéder aux cercles de pouvoir – pour plaider sa cause, celle des centaures et celle de la Lyphane.</li><li>Offrir à ses frères de Lorgol un renouveau et une reconnaissance – elle n’est pas là pour les ramener en Lyphane mais pour les éveiller, leur rendre leur âme et les émanciper de leur condition d’esclaves volontaires au service du Concordat.</li></ul><p>Si, à un quelconque moment, Sarangerel pense que les Éminences grises représentent un danger, ou envisagent de nuire à ses projets et à ses frères, elle cherche à les éliminer. Pour cela, elle fait mine de fuir avant de retourner la traque contre eux. La situation devient confuse et oppressante. Les chasseurs se retrouvent chassés tandis que des centaures armés de planches et de chevrons s’en prennent à ces « nantis des Tours ».</p><p><strong>Qui êtes-vous ?</strong> Sarangerel, prêtresse de l’emperesse nue, fière représentante du peuple des steppes de Minuit.</p><p><strong>Que faites-vous à Lorgol ?</strong> Je redonne l’espoir à mes frères et sœurs exploités par le Concordat, leur apporte du réconfort et réfléchis à un modèle meilleur, plus équilibré entre ceux qui travaillent sur les quais et ceux qui s’enrichissent assis sur leurs Alcôves.</p><p><strong>On nous a parlé d’un médaillon que vous posséderiez…</strong> Une larme de Sélène, oui. Je ne l’ai plus et cherche à la récupérer. C’est Théophraste, un savant de l’observatoire de la Brunante, qui la détient en ce moment.</p><p><strong>Qu’est-ce qu’une « larme de Sélène » ?</strong> Un bijou sacré des steppes de Minuit, une relique de l’emperesse nue utilisée par ses prêtresses comme un talisman. Un symbole de foi.</p><p><strong>Pourquoi Théophraste la détient-il ?</strong> (à moduler par le Psycholune selon l’histoire)</p><ul><li>Je la lui ai confiée pour quelques expériences, l’objet étant fort rare aussi loin de Lyphane. Il devait me la rendre, mais s’éternise.</li><li>Nous avons convenu qu’en échange de mon aide dans ses affaires, il me présenterait au monde des Mille Tours afin que je noue des alliances nouvelles entre mon peuple et le vôtre.</li><li>Il me l’a dérobée, mais je n’ose l’incriminer officiellement ni m’en prendre à lui de peur de desservir ma cause et celle de mes frères.</li></ul><p><em>Lorgol, Cité des Mille Tours, p. 66.</em></p>
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Sarangerel
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/lorgol/tokens/sarangerel_token.webp
+items:
+  - name: Nue telle l’emperesse
+    type: action
+    _id: 1z31jKCa0chdf2hc
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Sarangerel met à profit sa nudité pour étonner, intimider, déstabiliser. Toutes les cibles perdent 1 jeton conscience et 1 action au tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!d1rxaO93jmfSGzlp.1z31jKCa0chdf2hc'
+  - name: Dans la lune
+    type: action
+    _id: o5SkFD1RCJfWbMfo
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Frappée par une pierre ou un sabot surgi de nulle part, une cible perd 2 jetons conscience et passe le tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.o5SkFD1RCJfWbMfo'
+  - name: Piaffement
+    type: action
+    _id: CJyjzHzhPaEIBmQZ
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>L’esprit perturbé par le tambour des sabots et la prestance de Sarangerel, toutes les cibles perdent 1 jeton conscience et l’usage de leurs maîtrises magiques pendant 2 tours.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.CJyjzHzhPaEIBmQZ'
+  - name: Une seule âme
+    type: action
+    _id: PaXTVOI1m1yCTHBD
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Les centaures ruent et bousculent à l’unisson. Toutes les cibles perdent 3 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.PaXTVOI1m1yCTHBD'
+  - name: Une Lyphanienne dans la ville
+    type: intrigue
+    _id: QQkETVTMB5Xwd1xj
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Sarangerel est droite, fière, ingénue par certains aspects. Lorgol ne lui fait aucun cadeau. Faut-il la sortir d’un mauvais pas alors qu’elle découvre le Doyen et la cruauté de ses bourgeois ?</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.QQkETVTMB5Xwd1xj'
+  - name: Un rêve sélénite
+    type: intrigue
+    _id: z5n19zuzpTD0aFY5
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Sarangerel propage malgré elle la peste de l’âme. Sur les quais du Grand port, certains voient leurs yeux virer au blanc et se mettent à parler de l’emperesse de la lune qui vient les visiter en rêve.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.z5n19zuzpTD0aFY5'
+  - name: L’éternelle éplorée
+    type: intrigue
+    _id: Yvm0OYJ1GqwO5Hxp
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Et si Sarangerel inondait en fait Lorgol de larmes de Sélène ? Dans quel but ? Quelles sont les propriétés réelles de ces étranges cristaux ?</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!d1rxaO93jmfSGzlp.Yvm0OYJ1GqwO5Hxp'
+effects: []
+folder: eykpRZ5Ik9ejOvq5
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!d1rxaO93jmfSGzlp'

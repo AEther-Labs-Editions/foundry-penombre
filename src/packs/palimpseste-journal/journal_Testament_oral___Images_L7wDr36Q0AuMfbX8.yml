@@ -1,0 +1,259 @@
+name: Testament oral - Images
+_id: L7wDr36Q0AuMfbX8
+pages:
+  - sort: 100000
+    name: Rochronde
+    type: image
+    _id: HeJVBFZvPJorzuef
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Rochronde
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.HeJVBFZvPJorzuef'
+  - sort: 200000
+    name: Carte de Rochronde
+    type: image
+    _id: I1EidkngoXHCzP9X
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Carte de Rochronde
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/carte_de_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.I1EidkngoXHCzP9X'
+  - sort: 300000
+    name: Ewelf la Volpile
+    type: image
+    _id: 89b482QfkYCaCOeE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ewelf la Volpile
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/ewelf_la_volpile.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.89b482QfkYCaCOeE'
+  - sort: 400000
+    name: L’Effrontée
+    type: image
+    _id: yCmWGXhgaN8gULgE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: L’Effrontée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/l_effrontee.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.yCmWGXhgaN8gULgE'
+  - sort: 500000
+    name: Arbassin
+    type: image
+    _id: bzir996D9gejwMJo
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Arbassin
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/arbassin.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.bzir996D9gejwMJo'
+  - sort: 600000
+    name: Mésume-éminence
+    type: image
+    _id: xnwp7UvDbwzOtDfp
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Mésume-éminence
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/mesume_eminence.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.xnwp7UvDbwzOtDfp'
+  - sort: 700000
+    name: Manoir de Rochronde, rez-de-chaussée
+    type: image
+    _id: KArgJBvIN8ygU4c3
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Manoir de Rochronde, rez-de-chaussée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/plan_rdc_manoir_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.KArgJBvIN8ygU4c3'
+  - sort: 800000
+    name: Manoir de Rochronde, premier étage
+    type: image
+    _id: 3qJQzYoUVolbZFV4
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Manoir de Rochronde, premier étage
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/plan_1er_manoir_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.3qJQzYoUVolbZFV4'
+  - sort: 900000
+    name: Manoir de Rochronde, façade
+    type: image
+    _id: PqwGDgT7DOiR8DzJ
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Manoir de Rochronde, façade
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/facade_manoir_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.PqwGDgT7DOiR8DzJ'
+  - sort: 1000000
+    name: Manoir de Rochronde, environs
+    type: image
+    _id: bL8J8e8CPtJSPTUz
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Manoir de Rochronde, environs
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/carte_environs_manoir_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.bL8J8e8CPtJSPTUz'
+  - sort: 1100000
+    name: Le manoir de Rochronde, avec légende (MJ)
+    type: image
+    _id: IPE1JqbAbCzcTBJY
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le manoir de Rochronde, avec légende (MJ)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/le_manoir_de_rochronde_legende.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!L7wDr36Q0AuMfbX8.IPE1JqbAbCzcTBJY'
+folder: null
+categories: []
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!L7wDr36Q0AuMfbX8'

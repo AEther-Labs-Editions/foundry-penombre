@@ -1,0 +1,864 @@
+name: Le jeu des barons
+navigation: false
+thumb: systems/penombre/assets/scenarios/lorgol/illustrations/vignettes/le_jeu_des_barons.webp
+width: 2286
+height: 1424
+padding: 0.3
+initial:
+  x: null
+  'y': null
+  scale: null
+grid:
+  type: 0
+  size: 100
+  style: solidLines
+  thickness: 1
+  color: '#000000'
+  alpha: 0.2
+  distance: 1
+  units: ''
+tokenVision: false
+fog:
+  colors:
+    explored: null
+    unexplored: null
+  mode: 1
+environment:
+  darknessLevel: 0
+  darknessLock: false
+  globalLight:
+    enabled: false
+    alpha: 0.5
+    bright: false
+    color: null
+    coloration: 1
+    luminosity: 0
+    saturation: 0
+    contrast: 0
+    shadows: 0
+    darkness:
+      min: 0
+      max: 1
+  cycle: true
+  base:
+    hue: 0
+    intensity: 0
+    luminosity: 0
+    saturation: 0
+    shadows: 0
+  dark:
+    hue: 0.7138888888888889
+    intensity: 0
+    luminosity: -0.25
+    saturation: 0
+    shadows: 0
+drawings: []
+tokens: []
+lights: []
+notes: []
+sounds: []
+regions: []
+tiles:
+  - _id: bIx3PHQWaGQPgghN
+    name: artebrise
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/artebrise.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 20
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 1
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.bIx3PHQWaGQPgghN'
+  - _id: 3s6YwYAg7fsrZjxR
+    name: assiriance
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/assiriance.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 160
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 2
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.3s6YwYAg7fsrZjxR'
+  - _id: 1NhgKUZccDjzoFCZ
+    name: embrumes
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/embrumes.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 300
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 3
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.1NhgKUZccDjzoFCZ'
+  - _id: WnUMdVZFhpB2WBlr
+    name: emelgance
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/emelgance.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 440
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 4
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.WnUMdVZFhpB2WBlr'
+  - _id: yuqpgru8QBpvrUdR
+    name: essargue
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/essargue.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 580
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 5
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.yuqpgru8QBpvrUdR'
+  - _id: 6slE0LDxCjt0CEf0
+    name: faerens
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/faerens.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 720
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 6
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.6slE0LDxCjt0CEf0'
+  - _id: 7Ww5Ox1gMrZjg36M
+    name: fendange
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/fendange.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 860
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 7
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.7Ww5Ox1gMrZjg36M'
+  - _id: AqogcbftOOdnnDcI
+    name: fonstrige
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/fonstrige.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 1000
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 8
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.AqogcbftOOdnnDcI'
+  - _id: hs3qSVxWqIh3ADPr
+    name: frimaspre
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/frimaspre.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 1140
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 9
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.hs3qSVxWqIh3ADPr'
+  - _id: 34dAO6CKsu3s2vGc
+    name: istremont
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/istremont.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 20
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 10
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.34dAO6CKsu3s2vGc'
+  - _id: ekcxF3VDoAC41AZ2
+    name: moscagne
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/moscagne.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 160
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 11
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.ekcxF3VDoAC41AZ2'
+  - _id: Cy0htBCZ6Zl5eeGX
+    name: moughende
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/moughende.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 300
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 12
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.Cy0htBCZ6Zl5eeGX'
+  - _id: TK3HkNoRiQdcDITi
+    name: nivolte
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/nivolte.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 440
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 13
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.TK3HkNoRiQdcDITi'
+  - _id: oKVhOnnu9T83GZSL
+    name: olgard
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/olgard.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 580
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 14
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.oKVhOnnu9T83GZSL'
+  - _id: wj0tBGTCX1YHpOn4
+    name: ombernacre
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/ombernacre.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 720
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 15
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.wj0tBGTCX1YHpOn4'
+  - _id: oEHiyKkXZgQLzC1E
+    name: pennsaline
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/pennsaline.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 146
+    x: 860
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 16
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.oEHiyKkXZgQLzC1E'
+  - _id: TnMmOevtMaqT7h2T
+    name: rochronde
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/rochronde.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 130
+    height: 145
+    x: 1000
+    'y': 1624
+    elevation: 0
+    levels: []
+    sort: 17
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.TnMmOevtMaqT7h2T'
+  - _id: 9HtPhu1uFpzPdZo6
+    name: premier_baron-1
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/premier_baron.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 110
+    height: 110
+    x: 1320
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 100
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.9HtPhu1uFpzPdZo6'
+  - _id: Ahi0UV9CGiuLFM0F
+    name: premier_baron-2
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/premier_baron.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 110
+    height: 110
+    x: 1450
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 101
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.Ahi0UV9CGiuLFM0F'
+  - _id: gYeOi77vLHHNc8hC
+    name: marqueur_de_tour-3
+    texture:
+      src: systems/penombre/assets/scenarios/lorgol/blasons/marqueur_de_tour.webp
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    width: 110
+    height: 110
+    x: 1580
+    'y': 1454
+    elevation: 0
+    levels: []
+    sort: 102
+    rotation: 0
+    alpha: 1
+    hidden: false
+    locked: false
+    restrictions:
+      light: false
+      weather: false
+    occlusion:
+      modes: []
+      alpha: 0
+    video:
+      loop: true
+      autoplay: true
+      volume: 0
+    flags: {}
+    _key: '!scenes.tiles!YuV11jOYtTJDqRH5.gYeOi77vLHHNc8hC'
+walls: []
+playlist: null
+playlistSound: null
+journal: null
+journalEntryPage: null
+weather: ''
+folder: null
+flags: {}
+_stats:
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.361'
+  systemId: penombre
+  systemVersion: '#{VERSION}#'
+navName: ''
+ownership:
+  default: 0
+_id: YuV11jOYtTJDqRH5
+levels:
+  - _id: defaultLevel0000
+    name: Niveau
+    background:
+      src: systems/penombre/assets/scenarios/lorgol/illustrations/le_jeu_des_barons.webp
+      color: '#999999'
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    elevation:
+      bottom: 0
+      top: 20
+    foreground:
+      src: null
+      tint: '#ffffff'
+      alphaThreshold: 0.75
+    fog:
+      src: null
+      tint: '#ffffff'
+    textures:
+      anchorX: 0.5
+      anchorY: 0.5
+      offsetX: 0
+      offsetY: 0
+      fit: fill
+      scaleX: 1
+      scaleY: 1
+      rotation: 0
+    visibility:
+      levels: []
+    sort: 0
+    flags: {}
+    _key: '!scenes.levels!YuV11jOYtTJDqRH5.defaultLevel0000'
+shiftX: 0
+shiftY: 0
+initialLevel: defaultLevel0000
+transition:
+  type: null
+  duration: 1500
+  activeOnly: false
+navOrder: 0
+active: false
+sort: 700000
+templates: []
+_key: '!scenes!YuV11jOYtTJDqRH5'

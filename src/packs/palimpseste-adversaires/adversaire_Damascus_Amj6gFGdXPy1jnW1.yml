@@ -1,0 +1,153 @@
+name: Damascus
+type: adversaire
+_id: Amj6gFGdXPy1jnW1
+img: icons/svg/mystery-man.svg
+system:
+  description: assassin, brigand et élémentaliste
+  details: '<p>Damascus est un ogre entre deux âges maniant aussi bien le verbe que son arme, une masse à deux mains. Sa haute stature et son oreille manquante ne l’empêchent pas de veiller à son allure. Il choisit ses mots avec soin, ne sous-estime jamais ses adversaires, préfère la méthode à l’impulsivité.</p><p>Damascus peut rapidement constituer un suspect important : il n’a été embauché qu’il y a quelques jours et dans des circonstances assez troubles. S’ils sont interrogés, Oribelle et lui évoquent un passé de mercenaires au service du baron Phénicène de Moughende, puis des missions ponctuelles à Lorgol. De la mort de Grombance, ils prétendent ne rien savoir. Le garde avait ses habitudes dans une taverne non loin de la place qui penche et, malheureusement, il a reçu un mauvais coup un soir de beuverie (mauvais coup que Damascus lui a lui-même prodigué, sonder son esprit peut le révéler).</p><p>Si les Éminences grises parviennent à fouiller ses affaires personnelles (entreposées dans sa chambre au sous-sol), elles peuvent découvrir de petites fioles qui contiennent des élémentäs de givre… De quoi le confondre !</p><p>Les motivations de Damascus sont simples : il est très bien payé par le baron de Pennsaline et son représentant, un certain Mésume (Mésume-éminence), a fait très forte impression sur lui. Il est convaincu d’avoir enfin trouvé des employeurs qui le mèneront très loin. Sa fidélité leur est donc acquise.</p><p>Il a été chargé, avec Oribelle, de localiser les archives de Pardiem et d’y voler le testament d’Ermence de Rochronde. Il a gelé la cascade pour permettre aux Dyscadencés d’agir, et doit se coordonner avec eux même s’il les déteste – en retour, ces derniers ne cachent pas qu’ils le méprisent. Il ne se privera pas d’en poignarder un si ça peut renforcer sa couverture. Après tout, les « faux-accords » ne risquent rien, planqués dans leur repaire du Doyen, n’est-ce pas ?</p><p>S’il est découvert, il tentera de corrompre « le prévôt et ses assistants ». Il sait que ses maîtres recrutent de nombreux talents. Il ne tentera pas la même chose s’il sait qu’il s’agit d’éminences grises, même s’il pourrait imaginer les menacer.</p><p><em>Le palimpseste déchiré, p. 113.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Damascus
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Frappe fournaise
+    type: action
+    _id: 7GeaXhqP6oAddmp0
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Sa compétence dans le maniement des armes et sa longue expérience rendent Damascus très dangereux. Qui plus est, le feu qui brûle dans son cœur se transmet à son arme, qui s’enflamme. Que ce soit avec sa masse ou une épée, il inflige alors des blessures faisant perdre 4 jetons à sa cible.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.7GeaXhqP6oAddmp0'
+  - name: De tous les côtés
+    type: action
+    _id: V7sKBlbIlSHvWmVT
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Grâce à la brigue, Damascus agit avec célérité et précision. Il est également capable de prendre appui sur des obstacles comme des murs, des bureaux ou des chaises afin d’atteindre ses cibles. Voltigeant dans les airs, il frappe à la volée et fait perdre 2 jetons à tous ses adversaires.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.V7sKBlbIlSHvWmVT'
+  - name: Inverser le cours de la cascade
+    type: action
+    _id: yWtLDp56GiVtjlL9
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Damascus frappe et son poing, ou sa masse, soulève sa cible du sol. Celle-ci perd deux jetons et est projetée dans l’espace lointain.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.yWtLDp56GiVtjlL9'
+  - name: Cercueil de glace
+    type: action
+    _id: TktKrEHjww2LhsGm
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>S’il dispose d’une source d’eau à proximité, Damascus utilise l’un de ses élémentäs pour geler ses adversaires. Toutes les cibles perdent 1 jeton et passent le tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.TktKrEHjww2LhsGm'
+  - name: Oknac
+    type: intrigue
+    _id: jc1A04K3D5QY13Wp
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Damascus est terriblement misogyne. La présence de l’ogresse (voir p. 108) dans la tour de l’Onde est l’une des rares choses qui peut lui faire perdre son calme. Une femme indigne et infertile comme elle devrait être heureuse qu’on lui laisse nettoyer les latrines !</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.jc1A04K3D5QY13Wp'
+  - name: Oribelle
+    type: intrigue
+    _id: go6Fzk5Rf0EOpYZr
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Certes, cette femme d’une trentaine d’années joue du surin avec compétence, mais elle n’est qu’une femelle. Damascus n’a pas confiance en elle et compte s’en débarrasser à la première occasion. Il sera ravi de la pousser vers les Dyscadencés, ou de profiter de leur attaque pour l’assassiner.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.go6Fzk5Rf0EOpYZr'
+  - name: Le nadir
+    type: intrigue
+    _id: iV3BjXkC8EE4UAW2
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Ex-membre du nadir des Eaux noires, Damascus a quitté Moughende après avoir volé des secrets élémentaires de son école. Le vieux maître était gâteux et lui refusait le savoir qu’il méritait. Sa réussite actuelle n’en est-elle pas la preuve ? Cela vaut bien d’avoir quelques anciens camarades à ses trousses !</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.iV3BjXkC8EE4UAW2'
+  - name: De retour
+    type: intrigue
+    _id: jAHwClBHSD2628Dv
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>S’il survit à <em>Héritages contestés</em>, Damascus réapparaîtra comme un soutien fidèle de Mésume-éminence ou d’Ekam. Les Éminences grises le croiseront certainement à nouveau, et il sera sans pitié.</p>
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!Amj6gFGdXPy1jnW1.jAHwClBHSD2628Dv'
+effects: []
+folder: YaiEmDTzBtYypZKH
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!Amj6gFGdXPy1jnW1'

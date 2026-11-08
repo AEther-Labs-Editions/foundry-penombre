@@ -1,0 +1,391 @@
+name: Barons - Images
+_id: 4VUIbpROEAMFN01Q
+pages:
+  - sort: 100000
+    name: Abelain d’Émelgance (Émelgance)
+    type: image
+    _id: t8fSXQZihGSM6AP8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Abelain d’Émelgance (Émelgance)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/abelain_d_emelgance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.t8fSXQZihGSM6AP8'
+  - sort: 200000
+    name: Acérain d’Assiriance (Assiriance)
+    type: image
+    _id: ScK9S9EhYgFWpWTh
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Acérain d’Assiriance (Assiriance)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/acerain_d_assiriance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.ScK9S9EhYgFWpWTh'
+  - sort: 300000
+    name: Albedon d’Artebrise (Artebrise)
+    type: image
+    _id: IMW1mOCDPDfDZof6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Albedon d’Artebrise (Artebrise)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/albedon_d_artebrise.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.IMW1mOCDPDfDZof6'
+  - sort: 400000
+    name: Ambre de Mélancols (Frimaspre)
+    type: image
+    _id: c4d9RsLiJAjqM1CL
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ambre de Mélancols (Frimaspre)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/ambre_de_melancols.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.c4d9RsLiJAjqM1CL'
+  - sort: 500000
+    name: Cyriaque Steyr d’Olgard (Olgard, premier baron)
+    type: image
+    _id: EDE9jkKCs8CWDtMq
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Cyriaque Steyr d’Olgard (Olgard, premier baron)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/cyriaque_steyr_d_olgard.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.EDE9jkKCs8CWDtMq'
+  - sort: 600000
+    name: Ekam Lilouvrène des Cinq Falaises (Pennsaline)
+    type: image
+    _id: OGXVB7wFsRpH9c2q
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ekam Lilouvrène des Cinq Falaises (Pennsaline)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/ekam_lilouvrene.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.OGXVB7wFsRpH9c2q'
+  - sort: 700000
+    name: Ewelf de Rochronde (Rochronde)
+    type: image
+    _id: ej7EsCH1iFGJiYdG
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ewelf de Rochronde (Rochronde)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/ewelf_de_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.ej7EsCH1iFGJiYdG'
+  - sort: 800000
+    name: Gram du Crestoile (Nivolte)
+    type: image
+    _id: EAtknRC354r6nNA0
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Gram du Crestoile (Nivolte)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/gram_du_crestoile.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.EAtknRC354r6nNA0'
+  - sort: 900000
+    name: Jan Janérasme d’Esplige (Moscagne)
+    type: image
+    _id: LqHFncmnU96dFtt6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Jan Janérasme d’Esplige (Moscagne)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/jan_janerasme_d_esplige.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.LqHFncmnU96dFtt6'
+  - sort: 1000000
+    name: Lia de Faërens (Faërens)
+    type: image
+    _id: MDozxyfBBdMHkm1n
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Lia de Faërens (Faërens)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/lia_de_faerens.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.MDozxyfBBdMHkm1n'
+  - sort: 1100000
+    name: Lil Teriange de Fonstrige (Fonstrige)
+    type: image
+    _id: 4dUpMkgJy3ZPa5CE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Lil Teriange de Fonstrige (Fonstrige)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/lil_teriange_de_fonstrige.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.4dUpMkgJy3ZPa5CE'
+  - sort: 1200000
+    name: Litiol d’Embrumes (Embrumes)
+    type: image
+    _id: QwqVf6BfEO5Muiff
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Litiol d’Embrumes (Embrumes)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/litiol_d_embrumes.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.QwqVf6BfEO5Muiff'
+  - sort: 1300000
+    name: Louverain de Fendange (Fendange)
+    type: image
+    _id: cCIIR2ap1QesFdNs
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Louverain de Fendange (Fendange)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/louverain_de_fendange.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.cCIIR2ap1QesFdNs'
+  - sort: 1400000
+    name: Oregane d’Istremont (Istremont)
+    type: image
+    _id: Yw3sxeYTZqd42fVL
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Oregane d’Istremont (Istremont)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/oregane_d_istremont.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.Yw3sxeYTZqd42fVL'
+  - sort: 1500000
+    name: Phénicène de Moughende (Moughende)
+    type: image
+    _id: RzkSzbcu47aeXdfD
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Phénicène de Moughende (Moughende)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/phenicene_de_moughende.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.RzkSzbcu47aeXdfD'
+  - sort: 1600000
+    name: Silice des Asprets (Essargue)
+    type: image
+    _id: Hi9kfBwpcalG0YRl
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Silice des Asprets (Essargue)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/silice_des_asprets.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.Hi9kfBwpcalG0YRl'
+  - sort: 1700000
+    name: Sisselange d’Ombernacre (Ombernacre)
+    type: image
+    _id: eWCuKvzT5xkrT61y
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Sisselange d’Ombernacre (Ombernacre)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/sisselange_d_ombernacre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.eWCuKvzT5xkrT61y'
+folder: ao90V4KHVqk93Fod
+categories: []
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!4VUIbpROEAMFN01Q'

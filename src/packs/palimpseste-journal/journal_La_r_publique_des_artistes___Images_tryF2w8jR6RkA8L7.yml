@@ -1,0 +1,105 @@
+name: La république des artistes - Images
+_id: tryF2w8jR6RkA8L7
+pages:
+  - sort: 100000
+    name: Euphone
+    type: image
+    _id: 1K3IKU6eiHpRKL9m
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Euphone
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/euphone.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!tryF2w8jR6RkA8L7.1K3IKU6eiHpRKL9m'
+  - sort: 200000
+    name: Eyhide-inspirée
+    type: image
+    _id: geasDJCGLietGa2f
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Eyhide-inspirée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/eyhide_inspiree.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!tryF2w8jR6RkA8L7.geasDJCGLietGa2f'
+  - sort: 300000
+    name: Mandrieux
+    type: image
+    _id: 7UUAbvp5n5pfqwA1
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Mandrieux
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/mandrieux.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!tryF2w8jR6RkA8L7.7UUAbvp5n5pfqwA1'
+  - sort: 400000
+    name: Agone-alpha
+    type: image
+    _id: MVyq4dIKdR6jHA2x
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Agone-alpha
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/agone_alpha.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!tryF2w8jR6RkA8L7.MVyq4dIKdR6jHA2x'
+folder: null
+categories: []
+sort: 500000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!tryF2w8jR6RkA8L7'

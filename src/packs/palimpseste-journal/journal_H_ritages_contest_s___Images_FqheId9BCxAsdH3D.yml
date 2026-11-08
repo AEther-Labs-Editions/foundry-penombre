@@ -1,0 +1,127 @@
+name: Héritages contestés - Images
+_id: FqheId9BCxAsdH3D
+pages:
+  - sort: 100000
+    name: La tour de l’Onde
+    type: image
+    _id: oiMwXCu3WwEI0NQd
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: La tour de l’Onde
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/la_tour_de_l_onde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!FqheId9BCxAsdH3D.oiMwXCu3WwEI0NQd'
+  - sort: 200000
+    name: Arbassin
+    type: image
+    _id: 3SvycWYMU7ZboiuC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Arbassin
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/arbassin.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!FqheId9BCxAsdH3D.3SvycWYMU7ZboiuC'
+  - sort: 300000
+    name: L’Effrontée
+    type: image
+    _id: 4VZLTUEyCGMaS4b2
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: L’Effrontée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/l_effrontee.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!FqheId9BCxAsdH3D.4VZLTUEyCGMaS4b2'
+  - sort: 400000
+    name: Imogène
+    type: image
+    _id: hPqtTTwa7THKUtDC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Imogène
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/imogene.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!FqheId9BCxAsdH3D.hPqtTTwa7THKUtDC'
+  - sort: 500000
+    name: Mésume-éminence
+    type: image
+    _id: fl1c1pZwwvpkVHKo
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Mésume-éminence
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/mesume_eminence.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!FqheId9BCxAsdH3D.fl1c1pZwwvpkVHKo'
+folder: null
+categories: []
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!FqheId9BCxAsdH3D'

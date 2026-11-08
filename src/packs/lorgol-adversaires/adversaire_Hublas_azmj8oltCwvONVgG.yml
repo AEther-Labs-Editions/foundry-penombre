@@ -1,0 +1,124 @@
+name: Hublas
+type: adversaire
+_id: azmj8oltCwvONVgG
+img: icons/svg/mystery-man.svg
+system:
+  description: fantôme éclipsiste
+  details: '<p>Pour protéger la tour de l’école du Sablier, Cliomance a coutume de manifester par la geste le souvenir de son ancien propriétaire : l’éclipsiste Hublas. Tant qu’il est seul, il « rejoue » une journée banalement studieuse. Face à des inconnus, il réalise que des objets lui manquent (ceux que Gritiche a récupérés) et considère les intrus comme des voleurs à châtier.</p><p><em>Lorgol, Cité des Mille Tours, p. 139.</em></p>'
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Hublas
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Subterfuge dans les ombres
+    type: action
+    _id: P1p9SJTh5V0GXxlF
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Hublas disparaît dans une ombre ou un reflet et réapparaît le temps de donner un coup en traître avec sa rapière. Une cible perd 3 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!azmj8oltCwvONVgG.P1p9SJTh5V0GXxlF'
+  - name: Reflet
+    type: action
+    _id: tjS6NasLbXuKCME6
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Hublas matérialise un double illusoire de son adversaire qui attaque l’original. La cible doit se débarrasser d’un nouvel adversaire (difficulté 3).</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!azmj8oltCwvONVgG.tjS6NasLbXuKCME6'
+  - name: Tempête dans le sablier
+    type: action
+    _id: HtdRMjnFN4EEGKLe
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les étincelles du danseur de Hublas deviennent autant de grains de sable qui aveuglent et étouffent ses adversaires. Toutes les cibles perdent 1 jeton et l’usage de la vue, de l’ouïe et de la voix pour le tour suivant.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!azmj8oltCwvONVgG.HtdRMjnFN4EEGKLe'
+  - name: Plus qu’un souvenir
+    type: intrigue
+    _id: uObDWEAQMT6MD2pq
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Cliomance évoque trop souvent le souvenir de Hublas, qui prend peu à peu conscience de sa nature de fantôme. Il veut s’émanciper, mais il a besoin d’aide.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!azmj8oltCwvONVgG.uObDWEAQMT6MD2pq'
+  - name: Le maître et la gouvernante
+    type: intrigue
+    _id: 4S0VHioxxb68caDN
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Gritiche a déjà croisé le fantôme de Hublas et éprouve des sentiments très partagés à son égard. Donnera-t-elle un coup de pouce aux Éminences grises si elle pense pouvoir les aider à lutter contre l’encombrante et terrifiante Cliomance ?</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!azmj8oltCwvONVgG.4S0VHioxxb68caDN'
+  - name: Falun
+    type: intrigue
+    _id: FAnP5Ap5UgiAnbth
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le danseur de Hublas est désormais affranchi et il a rejoint Ométium. Selon les relations entre le mage et les Éminences grises, pourra-t-il devenir un allié – ou sera-t-il un ennemi ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!azmj8oltCwvONVgG.FAnP5Ap5UgiAnbth'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 500000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!azmj8oltCwvONVgG'

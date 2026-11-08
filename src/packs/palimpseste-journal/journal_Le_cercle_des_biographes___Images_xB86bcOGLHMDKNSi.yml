@@ -1,0 +1,105 @@
+name: Le cercle des biographes - Images
+_id: xB86bcOGLHMDKNSi
+pages:
+  - sort: 100000
+    name: Amertine
+    type: image
+    _id: HgADsd0Z1IdB5rz6
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Amertine
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/amertine.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!xB86bcOGLHMDKNSi.HgADsd0Z1IdB5rz6'
+  - sort: 200000
+    name: L’esquisse de Janiel
+    type: image
+    _id: IhHaansK8nlnYGvd
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: L’esquisse de Janiel
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/esquisse_de_janiel.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!xB86bcOGLHMDKNSi.IhHaansK8nlnYGvd'
+  - sort: 300000
+    name: Maillin
+    type: image
+    _id: Ib43AYtJvo61mE5B
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Maillin
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/maillin.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!xB86bcOGLHMDKNSi.Ib43AYtJvo61mE5B'
+  - sort: 400000
+    name: Pénombre et Eyhidiaze-asservie
+    type: image
+    _id: ggUWNqXrQmAw5SHE
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Pénombre et Eyhidiaze-asservie
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/penombre_et_eyhidiaze_asservie.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!xB86bcOGLHMDKNSi.ggUWNqXrQmAw5SHE'
+folder: null
+categories: []
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!xB86bcOGLHMDKNSi'

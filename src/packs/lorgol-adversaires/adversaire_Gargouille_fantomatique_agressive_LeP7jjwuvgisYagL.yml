@@ -1,0 +1,124 @@
+name: Gargouille fantomatique agressive
+type: adversaire
+_id: LeP7jjwuvgisYagL
+img: icons/svg/mystery-man.svg
+system:
+  description: souvenir matérialisé du massacre de la grande galerie
+  details: '<p>Des silhouettes se matérialisent dans la grande galerie : des gargouilles de pierre, en tous points semblables à celles qui avaient massacré les mages. Aussi nombreuses que les Éminences grises, elles ne tardent pas à les attaquer (difficulté 6). Vaincues, elles disparaissent sans laisser de traces.</p><p>Que les Éminences grises fassent front ou cherchent à fuir, la situation se complique avec l’arrivée d’un groupe de servantes. Leurs hurlements et leur fuite désordonnée donnent l’alerte. Elles attirent aussi sur elles l’attention de certaines gargouilles qui les prennent pour cibles.</p><p>Examiner l’esprit des gargouilles (par l’accord ou tout autre moyen magique) révèle qu’elles ne sont pas des illusions. Elles sont une manifestation tangible du passé du lieu. Elles croient être là pour massacrer des mages… à défaut, elles s’en prennent à ce qui y ressemble le plus (les Éminences grises) puis à tout ce qui semble les gêner (les servantes). Un art ancien (accord, décorum, geste) permet de déceler qu’une œuvre de geste pratiquée récemment a fait surgir ces créatures du passé : Cliomance a matérialisé par un rituel le souvenir de Lerschwin et des gargouilles (voir p. 131).</p><p><em>Lorgol, Cité des Mille Tours, p. 111.</em></p>'
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Gargouille fantomatique agressive
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Griffes de pierre
+    type: action
+    _id: r9DuSQxJK2Dtmatc
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La gargouille arrache et transperce le corps de sa cible, lui faisant perdre 3 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!LeP7jjwuvgisYagL.r9DuSQxJK2Dtmatc'
+  - name: Rugissement minéral
+    type: action
+    _id: FO8oTuHoFNcVdQ5Y
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un cri rocheux inarticulé impose son autorité à sa cible, qui perd 2 jetons et autant de succès sur son action suivante.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!LeP7jjwuvgisYagL.FO8oTuHoFNcVdQ5Y'
+  - name: Fantôme de pierre
+    type: action
+    _id: ClVZFWOvEQOe7HBR
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Au prochain tour, aucune action ou effet magique ne peut atteindre la gargouille, qui oscille entre le présent et le passé.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!LeP7jjwuvgisYagL.ClVZFWOvEQOe7HBR'
+  - name: Fantômes du passé
+    type: intrigue
+    _id: YzZxsCFSXiRdxcLX
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Lorgol n’oublie rien et des spectres semblables à ceux-ci sont régulièrement signalés dans les Mille Tours et ailleurs, réminiscences des plus grands traumatismes de la cité. Des banshees pourraient-elles transmettre le message de ces âmes tourmentées – celles des gargouilles, des mages, du Bossu ?</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!LeP7jjwuvgisYagL.YzZxsCFSXiRdxcLX'
+  - name: Échos de la mère
+    type: intrigue
+    _id: vmamotdpCooV1tBy
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Les gargouilles ont fidèlement servi Agone aux côtés d’Amertine. Le cercle féérique des Oubliées se souvient de ses enfants sacrifiés, trop vite partis. Les Éminences grises pourraient apaiser la souffrance de ces fées noires en suivant la piste des gargouilles et en s’assurant de leur sépulture.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!LeP7jjwuvgisYagL.vmamotdpCooV1tBy'
+  - name: Gardienne oubliée
+    type: intrigue
+    _id: E1Oh82rH7BWhd52S
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Une des protectrices d’Agone n’est pas morte. Blessée, elle a été engloutie par les marécages d’Adelguêne. Depuis plus de vingt ans, incapable de se libérer seule, elle attend, rumine sa solitude et sa tristesse, souffre en silence. Qui pourrait l’attacher à son service ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!LeP7jjwuvgisYagL.E1Oh82rH7BWhd52S'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!LeP7jjwuvgisYagL'

@@ -1,0 +1,127 @@
+name: Les éternels
+_id: S0ef9iRnYYD5RaeU
+pages:
+  - sort: 100000
+    name: Diurne
+    type: image
+    _id: OzHnLvwNps3M8FeC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Diurne
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/diurne.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!S0ef9iRnYYD5RaeU.OzHnLvwNps3M8FeC'
+  - sort: 200000
+    name: Instance
+    type: image
+    _id: TeeZPTTVsvhYHeht
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Instance
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/instance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!S0ef9iRnYYD5RaeU.TeeZPTTVsvhYHeht'
+  - sort: 300000
+    name: Morgane
+    type: image
+    _id: 2CeDnWwrIDxhB7J1
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Morgane
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/morgane.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!S0ef9iRnYYD5RaeU.2CeDnWwrIDxhB7J1'
+  - sort: 400000
+    name: Onyx et la Bête
+    type: image
+    _id: yOUhsivfFTdHm0FT
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Onyx et la Bête
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/onyx_et_la_bete.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!S0ef9iRnYYD5RaeU.yOUhsivfFTdHm0FT'
+  - sort: 500000
+    name: Sélène
+    type: image
+    _id: 579pa7vV3xkoovr0
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Sélène
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/bestiaire/selene.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!S0ef9iRnYYD5RaeU.579pa7vV3xkoovr0'
+folder: null
+categories: []
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!S0ef9iRnYYD5RaeU'

@@ -1,0 +1,124 @@
+name: Marmielle
+type: adversaire
+_id: aZnuqucdyEKIm6eM
+img: icons/svg/mystery-man.svg
+system:
+  description: lutine accordée
+  details: '<p>Le baron Sisselange d’Ombernacre est disposé à trahir son alliance avec Moughende et à dédaigner l’or du Concordat si le collège du Souffre-jour lui livre une accordée qui se cache dans Lorgol : « Elle s’appelle Marmielle. Une accordée du violon, une vieille lutine. Vous la reconnaîtrez peut-être à ses yeux vairons. Elle est insupportable mais elle vous paraîtra bien gentillette, j’en suis désolé. Elle aime les animaux – n’est-ce pas mignon ? Il me la faut, pieds et poings liés, mais vivante. »</p><p>Ce qu’un musicien de Lorgol peut révéler de Marmielle :</p><ul><li>C’est une vieille lutine violoniste qui parcourt l’Harmonde pour rencontrer des accordés, tisser des liens entre leurs communautés, trouver des apprentis, etc.</li><li>Lorsqu’elle fait halte à Lorgol, elle se fait appeler Talice, ou Sorsine, et cache son regard derrière des bésicles aux verres fumés.</li><li>Elle s’occupe d’un hospice pour enfants abandonnés nommé le Clos du Luth. Elle soigne et réconforte ses pensionnaires, notamment grâce à des animaux qu’elle contrôle par l’accord.</li><li>Elle aime parler avec de nouveaux accordés à Lorgol, de la nature de leur art, de leurs conditions matérielles, d’éthique de l’accord, etc.</li></ul><p>Le Clos du Luth est un ancien domaine viticole du Malehaut, au sud de Lorgol. Il accueille une vingtaine d’enfants, de deux à seize ans, dans un havre de paix peuplé de lapins, d’oiseaux, de chats et de chiens, sous la direction de Tandris, un ogre bricoleur et Blise, une banshee aux lèvres cousues. Ils préviennent Marmielle si d’étranges fouineurs rôdent autour du Clos, et la protègent contre toute tentative d’agression.</p><p>Discrète, Marmielle fait preuve d’une grande prudence, comme si elle se savait traquée. Elle n’offre pas sa confiance à la légère, même à d’autres accordés, et s’efforce d’avoir toujours une porte de sortie.</p><p><em>Lorgol, Cité des Mille Tours, p. 118.</em></p>'
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Marmielle
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Charme animal
+    type: action
+    _id: YEx0SoEa5RTHvPuS
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Marmielle utilise l’accord pour requérir l’aide d’animaux à proximité. Chacun est représenté par une difficulté de 3 et peut se sacrifier pour subir les effets d’une action des Éminences grises à la place de la lutine.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!aZnuqucdyEKIm6eM.YEx0SoEa5RTHvPuS'
+  - name: Oubliez-moi
+    type: action
+    _id: OVRzaLIZVPu057gK
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Toutes les cibles perdent 1 jeton conscience et doivent consacrer une action à réfléchir à ce qu’elles veulent faire au prochain tour.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!aZnuqucdyEKIm6eM.OVRzaLIZVPu057gK'
+  - name: Sanglots du violon
+    type: action
+    _id: FJQGJq85GdfJczMw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La musique de Marmielle vrille l’esprit de sa cible, qui perd 3 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!aZnuqucdyEKIm6eM.FJQGJq85GdfJczMw'
+  - name: La lucinienne isolée
+    type: intrigue
+    _id: qavZnhipJ5EpNmiZ
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Marmielle fait partie des Luciniens (voir <em>Le Grimoire des Éminences</em>, p. 282), mais elle a tragiquement perdu son orchestre, trahie par des faux-accords. Elle cherche à en reconstituer un, mais avec une extrême prudence…</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!aZnuqucdyEKIm6eM.qavZnhipJ5EpNmiZ'
+  - name: Des alliés redevables
+    type: intrigue
+    _id: hrtZC5HFFRftoG4e
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Plusieurs des enfants qu’elle a secourus par le passé ont grandi, travaillent un peu partout dans Lorgol ou ailleurs, et considèrent avoir une dette envers Marmielle. Ils la protégeront et l’aideront en toutes circonstances. Les Éminences grises en connaissent peut-être certains.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!aZnuqucdyEKIm6eM.hrtZC5HFFRftoG4e'
+  - name: Apocalypse verveine
+    type: intrigue
+    _id: LcX2QROdwxetkCHI
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Marmielle est une amie de Bonne maman et des Mille. Elle se réfugie parfois au square Rhizame lorsqu’elle souhaite se faire oublier (voir <em>Le Premier Cahier Gris, trois scénarios pour découvrir Pénombre</em>, p. 6).</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!aZnuqucdyEKIm6eM.LcX2QROdwxetkCHI'
+effects: []
+folder: 0LqXkyKcYW7sZJBU
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!aZnuqucdyEKIm6eM'

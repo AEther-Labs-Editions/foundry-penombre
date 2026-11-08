@@ -1,0 +1,259 @@
+name: Rhapsodie brisée - Images
+_id: 0wQkVNu6oXpmx0f5
+pages:
+  - sort: 100000
+    name: Le Brisant maritime (1)
+    type: image
+    _id: E2JAlS4rjNQwmm10
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant maritime (1)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant_maritime_1.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.E2JAlS4rjNQwmm10'
+  - sort: 200000
+    name: Le Brisant maritime (2)
+    type: image
+    _id: K1vAdhHptVquqUNu
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant maritime (2)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant_maritime_2.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.K1vAdhHptVquqUNu'
+  - sort: 300000
+    name: Le Brisant maritime (3)
+    type: image
+    _id: m7nLRFxClrMv0VJf
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Brisant maritime (3)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_brisant_maritime_3.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.m7nLRFxClrMv0VJf'
+  - sort: 400000
+    name: Clavis
+    type: image
+    _id: pxi43QpkoCDK8aeJ
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Clavis
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/clavis.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.pxi43QpkoCDK8aeJ'
+  - sort: 500000
+    name: Damiale
+    type: image
+    _id: SjUxLm4u63mQ0CJt
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Damiale
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/damiale.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.SjUxLm4u63mQ0CJt'
+  - sort: 600000
+    name: Shène
+    type: image
+    _id: d5BoTTACjqy0R8iX
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Shène
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/shene.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.d5BoTTACjqy0R8iX'
+  - sort: 700000
+    name: Le puits de jour du Vert-Mirant
+    type: image
+    _id: CfAh0YcIjnBY1PnL
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le puits de jour du Vert-Mirant
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/le_vert_mirant.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.CfAh0YcIjnBY1PnL'
+  - sort: 800000
+    name: Orchal
+    type: image
+    _id: XaEC3wSJnw95GILq
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Orchal
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/orchal.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.XaEC3wSJnw95GILq'
+  - sort: 900000
+    name: Ométium
+    type: image
+    _id: uro8WWfgeHFUdyGC
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ométium
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/ometium.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.uro8WWfgeHFUdyGC'
+  - sort: 1000000
+    name: Le père Demestre
+    type: image
+    _id: g2ag0P58Hgos1KBd
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le père Demestre
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/le_pere_demestre.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.g2ag0P58Hgos1KBd'
+  - sort: 1100000
+    name: Notre-Dame des Flots
+    type: image
+    _id: MbTpZAm71CgmvKGt
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Notre-Dame des Flots
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/illustrations/notre_dame_des_flots.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!0wQkVNu6oXpmx0f5.MbTpZAm71CgmvKGt'
+folder: nT8cLBXOKUtx36kP
+categories: []
+sort: 800000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!0wQkVNu6oXpmx0f5'

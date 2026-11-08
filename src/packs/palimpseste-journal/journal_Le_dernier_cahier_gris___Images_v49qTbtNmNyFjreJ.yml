@@ -1,0 +1,83 @@
+name: Le dernier cahier gris - Images
+_id: v49qTbtNmNyFjreJ
+pages:
+  - sort: 100000
+    name: Le souffre-jour
+    type: image
+    _id: 9vrSTZiHeUDgwjtU
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le souffre-jour
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/le_souffre_jour.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!v49qTbtNmNyFjreJ.9vrSTZiHeUDgwjtU'
+  - sort: 200000
+    name: Le Griot
+    type: image
+    _id: xsXMGC9P8GkMKG0i
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Le Griot
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/le_griot.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!v49qTbtNmNyFjreJ.xsXMGC9P8GkMKG0i'
+  - sort: 300000
+    name: Agone-spadassin
+    type: image
+    _id: l6ixqew2KZMmAbGl
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Agone-spadassin
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/agone_spadassin.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!v49qTbtNmNyFjreJ.l6ixqew2KZMmAbGl'
+folder: null
+categories: []
+sort: 400000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!v49qTbtNmNyFjreJ'

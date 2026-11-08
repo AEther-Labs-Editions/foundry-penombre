@@ -1,0 +1,127 @@
+name: Crone et Marelle
+type: adversaire
+_id: n8Wopm2OzTuGoByn
+img: icons/svg/mystery-man.svg
+system:
+  description: chasseurs de Minuit, dévoreurs d’harmoniques
+  details: '<p><strong>Difficulté globale : 20</strong></p><ul><li>Leur échapper – pour un temps : 8.</li><li>Résister à l’envie d’abandonner toute lutte pour se complaire dans la mélancolie : 3.</li><li>Les faire tomber de leur cheval : 5.</li><li>Bloquer leur bouche démesurée avec un objet imprégné de l’harmonique âme ou un miroir, et ainsi les empêcher de dévorer leurs cibles : 5.</li></ul><p>Les chasseurs de Minuit (voir p. 58) dévorent – littéralement – tout ce qu’ils croisent. L’harmonique esprit est si puissante lorsque l’Harmonde change qu’ils le vivent comme un festin. Il ne reste, après eux, qu’une morne poussière grise et un désert sans vie.</p><p>Les chasseurs chevauchent de blanches juments efflanquées. Ils se repèrent de loin avec leurs vêtements d’un blanc immaculé au liseré argenté. Ce qui frappe dans leur physionomie, c’est combien ils sont opposés. Sire Crone est un homme petit, trapu et raide. Dame Marelle est une grande sirène élancée, voire dégingandée. Si le premier est taiseux et sans expression, la seconde est affable et volubile. Chose étrange, tous les deux portent un léger voile argenté accroché à des boucles d’oreille nacrées et qui dissimule leur bouche.</p><p>Les chasseurs de Minuit ne considèrent pas les Éminences grises comme des ennemies – ou plutôt, ils ont de plus intéressantes proies à pourchasser. Il est possible de parler avec eux, ou de les attaquer, mais ces créatures sont probablement capables de vaincre les agents du Souffre-jour. Il n’est pas indiqué ici de mettre en scène une confrontation : il s’agit d’ouvrir une porte, de montrer une nouvelle menace et de distiller quelques indices.</p><p>Les chasseurs de Minuit peuvent apprendre aux Éminences grises que :</p><ul><li>ils œuvrent pour la plus grande gloire de leur mère la lune ;</li><li>toute magie, c’est-à-dire toute altération des harmoniques, est l’ennemie de leur mère et doit être dévorée – ce qui inclut actuellement toute la péninsule de Rochronde ;</li><li>l’esprit est si puissant à Rochronde que tout en est gorgé – le moindre brin d’herbe, les bêtes, les gens, même l’air porte le parfum de cette harmonique ;</li><li>le parfum de magie qui émane des Éminences grises est alléchant, mais ils s’occuperont d’elles plus tard.</li></ul><p><em>Le palimpseste déchiré, p. 131.</em></p>'
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 2
+    max: 2
+prototypeToken:
+  name: Crone et Marelle
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Morsure d’argent
+    type: action
+    _id: tNXZDMxUh4nWpSXb
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un chasseur se jette sur sa cible et la mord, infligeant une perte de 4 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!n8Wopm2OzTuGoByn.tNXZDMxUh4nWpSXb'
+  - name: Complainte
+    type: action
+    _id: S2lYBTs1sKkVV1ZG
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Marelle chantonne une triste ritournelle et sa voix s’infiltre entre les harmoniques. Toutes les cibles perdent 1 jeton pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!n8Wopm2OzTuGoByn.S2lYBTs1sKkVV1ZG'
+  - name: Aura de tristesse
+    type: action
+    _id: o2c8ddg8nBFskCFp
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La seule présence des chasseurs de Minuit génère une ambiance de mélancolie profonde poussant à la lassitude et au défaitisme. Tant que les cibles voient les chasseurs, elles subissent 2 éléments désavantageux.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!n8Wopm2OzTuGoByn.o2c8ddg8nBFskCFp'
+  - name: Miroir
+    type: action
+    _id: EjujdNpg456dqodm
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>La prochaine attaque ciblant les chasseurs est renvoyée à son auteur, comme si elle se réfléchissait dans un miroir.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!n8Wopm2OzTuGoByn.EjujdNpg456dqodm'
+  - name: Horreur lunaire
+    type: action
+    _id: CEhBmCMqSd2Du0D8
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Les deux chasseurs de Minuit retirent leur voile et révèlent leurs dents taillées en pointe dans un sourire carnassier. Ils inspirent et les harmoniques s’engouffrent dans leur bouche. Toutes, sauf celle de l’âme. Toutes les cibles présentes perdent 2 jetons et la capacité à utiliser les magies autres que les arts anciens au prochain tour.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!n8Wopm2OzTuGoByn.CEhBmCMqSd2Du0D8'
+  - name: Dévoration
+    type: action
+    _id: RBMhIruGoRQCQwQw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>La bouche des chasseurs s’agrandit démesurément et ils tentent d’engloutir l’une de leurs cibles, qui perd 8 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!n8Wopm2OzTuGoByn.RBMhIruGoRQCQwQw'
+effects: []
+folder: YxMzeVAxmJotfk58
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!n8Wopm2OzTuGoByn'

@@ -1,0 +1,124 @@
+name: Le père Demestre
+type: adversaire
+_id: 9sn1EFM01deNsvn6
+img: systems/penombre/assets/scenarios/lorgol/portraits/le_pere_demestre.webp
+system:
+  description: croisé, héraut de la Cure
+  details: '<p>L’église des Neufs Repentants est un bastion liturge connu des autorités lorgoliennes (et du collège du Souffre-jour), au fond d’une impasse sur le flanc sud de la colline du Malehaut. Son abbé, le père Demestre, ne se cache pas : il sait qu’il est espionné par des agents urguemands qui savent qu’il se sait observé.</p><p>Le père Demestre est un humain d’une quarantaine d’années. Petit, le cheveu brun en brosse, la barbe taillée de près, il suit, sous des dehors modernes et sympathiques, la ligne dure des croisés liturges. Il n’a pas participé à l’invasion de Rochronde, mais il a été un agent convaincu et zélé de la Cure abymoise. Il a été affecté à Lorgol afin d’y reproduire « le miracle de la cité des Ombres ». À la tête des vicaires de Lorgol, il étend son réseau d’influence, écoute et prend son temps. Sa foi en saint Neuvêne est inaltérable et il considère les Urguemands comme des enfants perdus : pas de mépris, mais beaucoup de compassion mêlée de condescendance. Beaucoup de colère aussi contre ceux qui les fourvoient.</p><p>La foi du père Demestre se nourrit de son talent inné pour le prisme : il voit la lumière qui entoure et naît de chaque être vivant, « preuve indiscutable de la présence universelle de saint Neuvêne ».</p><p><em>Lorgol, Cité des Mille Tours, p. 180.</em></p>'
+  adversite:
+    valeur: 3
+    max: 3
+  resilience:
+    valeur: 15
+    max: 15
+  dissonance:
+    harmonique: ame
+    valeur: 0
+    max: 0
+prototypeToken:
+  name: Le père Demestre
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/lorgol/tokens/le_pere_demestre_token.webp
+items:
+  - name: Sainte Lumière
+    type: action
+    _id: DNxEAzwC61lYro4H
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le père Demestre invoque le Saint Nom de Neuvêne pour éclairer l’Harmonde. Toutes les sources de lumière éblouissent ses adversaires, qui perdent 1 jeton conscience et la vue pour le prochain tour.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!9sn1EFM01deNsvn6.DNxEAzwC61lYro4H'
+  - name: Sainte Parole
+    type: action
+    _id: VyojEyJx4G9LOesB
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le père Demestre convoque le Verbe Immanent, qui stupéfie de toute sa puissance. Face à la révélation de la Sainte Parole, les oreilles de sa cible se mettent à saigner. Cette cible perd 2 jetons et passe son prochain tour.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9sn1EFM01deNsvn6.VyojEyJx4G9LOesB'
+  - name: Sainte Flamme
+    type: action
+    _id: vTqFu6D1CIOevboq
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Inspiré par la Foi, le père Demestre dirige la flamme des cierges qui l’entourent en un rayon de lumière qui brûle le cœur de sa cible impie, provoquant une perte de 2 jetons par tour pendant 3 tours.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9sn1EFM01deNsvn6.vTqFu6D1CIOevboq'
+  - name: Agents dormants
+    type: intrigue
+    _id: jtphF7AvxAVMitPW
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le réseau de fidèles lorgoliens convertis à saint Neuvêne constitue une armée dont seul le collège du Souffre-jour apprécie la puissance. Rares seraient les fanatiques à risquer leur vie pour défendre leur curé, mais beaucoup pourraient jouer de leur influence pour aider les Liturges à Lorgol. Une épouse prodiguant de « bons » conseils à son sergent de mari, un propriétaire de cavalcade fermant un passage, un vigilant omettant de transmettre un ordre…</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9sn1EFM01deNsvn6.jtphF7AvxAVMitPW'
+  - name: Martyrs de la foi
+    type: intrigue
+    _id: iczKzKWz1pqHHg3v
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: '<p>Expert en propagande et en rhétorique, le père Demestre n’aurait aucun mal à inventer des martyrs innocents torturés et assassinés par les maléfiques éminences grises du Souffre-jour ou par la garde sénéchale et son inhumaine capitaine. Un enfant et sa mère, une adolescente, une mort horrible, un symbole : les ferments d’une émeute.</p>'
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9sn1EFM01deNsvn6.iczKzKWz1pqHHg3v'
+  - name: Sauveur de Lorgol
+    type: intrigue
+    _id: hoqjoWbmPj2ZMCEN
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Depuis des années, les propagandistes liturges content la puissance de la foi capable de repousser les abominations des Cornes et des Abysses. Depuis quelques semaines, ils préparent l’opinion lorgolienne à réclamer l’aide des croisés pour vaincre les abominations venues de l’océan ou des profondeurs démoniaques… Saint Neuvêne lui-même n’a-t-il pas sauvé Lorgol en abattant la tarasque ?</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!9sn1EFM01deNsvn6.hoqjoWbmPj2ZMCEN'
+effects: []
+folder: ulQCG10X0AGvR1VA
+sort: 200000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!9sn1EFM01deNsvn6'

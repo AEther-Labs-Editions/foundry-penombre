@@ -1,0 +1,83 @@
+name: Instances - Images
+_id: CGvHNLSSUzIaWf6J
+pages:
+  - sort: 100000
+    name: Adelguêne
+    type: image
+    _id: PkqxZwUidmDVM7YZ
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Adelguêne
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/illustrations/adelguene.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!CGvHNLSSUzIaWf6J.PkqxZwUidmDVM7YZ'
+  - sort: 200000
+    name: Ermence de Rochronde
+    type: image
+    _id: aTsoMExqj5VN2frc
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Ermence de Rochronde
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/ermence_de_rochronde.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!CGvHNLSSUzIaWf6J.aTsoMExqj5VN2frc'
+  - sort: 300000
+    name: Lerschwin
+    type: image
+    _id: 2kgElPKVThtfFh6E
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Lerschwin
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/lerschwin.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!CGvHNLSSUzIaWf6J.2kgElPKVThtfFh6E'
+folder: null
+categories: []
+sort: 600000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!CGvHNLSSUzIaWf6J'

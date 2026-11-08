@@ -1,0 +1,110 @@
+name: Dyscadencé
+type: adversaire
+_id: FQ2XCFlpJQ8IGqHP
+img: icons/svg/mystery-man.svg
+system:
+  description: contre-accord assassin
+  details: <p>Seul, un Dyscadencé est un adversaire dissonant. Ensemble, les Dyscadencés deviennent redoutables.</p><p>Ces assassins (un par Éminence grise, au moins trois) se louent autant comme contre-accords (voir <em>Lorgol, Cité des Mille Tours</em>, p. 108) que pour leurs capacités à semer la mort et la terreur. Dénués de tout scrupule, ils sont ici les agents du baron Ekam Lilouvrène des Cinq Falaises et de son nouveau conseiller, Mésume-éminence. Ils se terrent dans leur sanctuaire, un hôtel particulier du Doyen, d’où ils jouent sans interruption pour mener leur assaut.</p><p>Grâce à Damascus qui a interrompu le flot de la cascade, les accordés ont pu pénétrer dans la tour de l’Onde. Ils ont contaminé l’esprit d’étudiants, de professeurs ou de membres du personnel rencontrés juste avant la fermeture de la tour. Ils contrôlent leurs actes, se cachent dans leur esprit et peuvent « sauter » dans un nouvel hôte grâce à l’usage de leurs guimbardes. Les Dyscadencés poignardent, ravagent et enflamment les émotions. Ils créent le chaos pour permettre à l’un d’entre eux de se glisser dans l’esprit d’Imogène, découvrir dans ses souvenirs où se trouve le testament d’Ermence de Rochronde, s’y rendre et mettre la main dessus.</p><p><em>Le palimpseste déchiré, p. 109-110.</em></p>
+  adversite:
+    valeur: 2
+    max: 2
+  resilience:
+    valeur: 10
+    max: 10
+  dissonance:
+    harmonique: ame
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Dyscadencé
+  disposition: -1
+  texture:
+    src: icons/svg/mystery-man.svg
+items:
+  - name: Coup en traître
+    type: action
+    _id: ZWaqtWiqVBrePC2W
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Prenant le contrôle de la personne qu’il a infectée, le Dyscadencé attaque par surprise. Cette attaque sournoise inflige une perte de 2 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!FQ2XCFlpJQ8IGqHP.ZWaqtWiqVBrePC2W'
+  - name: Paralysie
+    type: action
+    _id: 90yXt8On4kThQcgw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Le Dyscadencé assaille l’esprit de sa cible de visions – un labyrinthe où résonnent les guimbardes. La cible perd 1 jeton conscience et 1 succès sur chacune de ses trois prochaines actions.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!FQ2XCFlpJQ8IGqHP.90yXt8On4kThQcgw'
+  - name: Parasite musical
+    type: action
+    _id: zAwaXA7kQyAqBqsO
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Toutes les cibles voient l’une de leurs 2 prochaines actions confiée au Psycholune, qui devra cibler les autres mortels présents et non l’adversaire. Chaque joueur choisit s’il délègue au Psycholune la première ou la seconde action de son personnage. Chaque Éminence grise doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de l’âme.</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!FQ2XCFlpJQ8IGqHP.zAwaXA7kQyAqBqsO'
+  - name: Avoir la main haute
+    type: intrigue
+    _id: 4bDhOFpDVfYXAgiU
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Survivre à la tentative d’assassinat d’un Dyscadencé n’est pas chose aisée. Si les Éminences grises y parviennent, cela devrait avoir un certain retentissement dans le quartier des Mille Tours, voire au-delà. Pour peu que leur véritable identité fuite également, certains voudront sûrement s’entretenir avec elles pour en apprendre plus sur les dangereux assassins, ou les engager.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!FQ2XCFlpJQ8IGqHP.4bDhOFpDVfYXAgiU'
+  - name: Un rescapé
+    type: intrigue
+    _id: VLG2ZzPSEp6xyV31
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Si les Éminences grises se montrent vraiment efficaces, un Dyscadencé se terre dans l’esprit de son hôte et tente d’y rester caché. L’accordé est susceptible de frapper plus tard, quand les agents du Souffre-jour s’y attendent le moins et, cette fois-ci, pas au hasard.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!FQ2XCFlpJQ8IGqHP.VLG2ZzPSEp6xyV31'
+effects: []
+folder: YaiEmDTzBtYypZKH
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!FQ2XCFlpJQ8IGqHP'

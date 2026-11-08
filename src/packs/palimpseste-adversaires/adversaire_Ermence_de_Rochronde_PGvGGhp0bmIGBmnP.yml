@@ -1,0 +1,127 @@
+name: Ermence de Rochronde
+type: adversaire
+_id: PGvGGhp0bmIGBmnP
+img: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/ermence_de_rochronde.webp
+system:
+  description: baron, assassin, avatar d’Instance et père haï
+  details: <p>Par la voix d’Ermence de Rochronde s’exprime Instance.</p><p>Si Agone-tierce ou les Éminences grises sont vaincues par Instance-Ermence, la volonté de l’éternelle s’impose sur ce mouvement de l’opéra. À l’inverse, une victoire contre Instance-Ermence permet à Agone-tierce d’affirmer sa volonté. Si les deux s’entre-tuent, c’est le camp défendu par les Éminences grises qui l’emporte.</p><p><em>Le palimpseste déchiré, p. 186-188.</em></p>
+  adversite:
+    valeur: 5
+    max: 5
+  resilience:
+    valeur: 25
+    max: 25
+  dissonance:
+    harmonique: esprit
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Ermence de Rochronde
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/tokens/ermence_de_rochronde_token.webp
+items:
+  - name: Vous vous croyez à la hauteur ?
+    type: action
+    _id: jaJ5dKC6yQlGk4xv
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Ermence frappe, désinvolte et précis. Une cible perd 5 jetons.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.jaJ5dKC6yQlGk4xv'
+  - name: Insolents !
+    type: action
+    _id: 8d6aER3daCGW9ffO
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Ermence de Rochronde balaie ses cibles d’un revers de la main. Des tuiles tombent, des pavés volent, un mur ou un encorbellement s’effondre. Toutes les cibles perdent 3 jetons.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.8d6aER3daCGW9ffO'
+  - name: Clercs et marionnettes
+    type: action
+    _id: 2HQnEHFLURYMUuJw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un protagoniste secondaire de la scène (ni une alternative, ni une Éminence grise) se joint à Ermence de Rochronde et devient son allié (difficulté 5).</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.2HQnEHFLURYMUuJw'
+  - name: Vous êtes pitoyables !
+    type: action
+    _id: 6YRkZ1D112jmadVc
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Au tour suivant, toutes les actions des cibles échouent lamentablement – par maladresse ou malchance. (Psycholune, ne précisez pas cet effet à l’avance, laissez les Éminences grises agir normalement, puis annoncez-leur leur surprenant échec).</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.6YRkZ1D112jmadVc'
+  - name: Je vous briserai !
+    type: action
+    _id: RABDEaCTGaLjQPMO
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Ermence de Rochronde impose sa volonté, soit par une tirade terrifiante (la magistrate), soit en manipulant les mouvements et l’esprit de ses cibles (le marionnettiste). Toutes les cibles perdent 2 jetons par tour pendant 3 tours. L’effet est autant physique que mental.</p>
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.RABDEaCTGaLjQPMO'
+  - name: Vous imaginiez pouvoir me vaincre ?
+    type: action
+    _id: v2e5ANGQ1koXaQHV
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: <p>Le costume d’Ermence de Rochronde tombe et les Éminences grises font désormais face à Instance (magistrate, ou marionnettiste). Toutes les cibles voient l’une de leurs 2 prochaines actions confiée au Psycholune, qui devra cibler les autres mortels présents et non l’adversaire. Chaque joueur choisit s’il délègue au Psycholune la première ou la seconde action de son personnage. Chaque Éminence grise doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de l’esprit.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!PGvGGhp0bmIGBmnP.v2e5ANGQ1koXaQHV'
+effects: []
+folder: G2i8WJ0JFfjmm7k9
+sort: 300000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!PGvGGhp0bmIGBmnP'

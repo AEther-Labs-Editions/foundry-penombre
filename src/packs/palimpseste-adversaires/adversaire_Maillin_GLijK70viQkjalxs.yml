@@ -1,0 +1,168 @@
+name: Maillin
+type: adversaire
+_id: GLijK70viQkjalxs
+img: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/maillin.webp
+system:
+  description: professeur du Souffre-jour, accordé et lucinien
+  details: <p>Maillin joue habituellement des cloches tubulaires, mais il improvise sans peine ses rythmes à partir de n’importe quelle surface !</p><p><em>Le palimpseste déchiré, p. 138.</em></p>
+  adversite:
+    valeur: 4
+    max: 4
+  resilience:
+    valeur: 20
+    max: 20
+  dissonance:
+    harmonique: ame
+    valeur: 1
+    max: 1
+prototypeToken:
+  name: Maillin
+  disposition: -1
+  texture:
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/tokens/maillin_token.webp
+items:
+  - name: Rêve de serpent
+    type: action
+    _id: rcNM7p6dGv92nfdm
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Maillin improvise un roulement rapide et violent, un battement qui force sa cible à se jeter de toutes ses forces sur quelque chose – ou quelqu’un – de dangereux. Une cible perd 4 jetons conscience.</p>
+    effects: []
+    folder: null
+    sort: 100000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!actors.items!GLijK70viQkjalxs.rcNM7p6dGv92nfdm'
+  - name: Crises
+    type: action
+    _id: qWzdfIQvLguDunBv
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un long roulement alterné qui monte en puissance jusqu’à l’explosion ! Toutes les cibles ressentent ce crescendo dans leur âme et sont frappées de vertige, perdant 1 jeton et 1 succès sur leur action suivante.</p>
+    effects: []
+    folder: null
+    sort: 200000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.qWzdfIQvLguDunBv'
+  - name: Incantation
+    type: action
+    _id: sVy9WOlxpRAD5zvn
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Les percussions de Maillin charment un personnage qui assiste à l’affrontement – milicien, vigilant, simple passant. Ce dernier se sent obligé d’intervenir pour protéger l’innocent musicien. Il se découvre éventuellement des ressources insoupçonnées, galvanisé par la musique (allié, difficulté 4).</p>
+    effects: []
+    folder: null
+    sort: 300000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.sVy9WOlxpRAD5zvn'
+  - name: Platine
+    type: action
+    _id: HQMxH7PuQwmosonw
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: adverse
+      description: <p>Un rythme syncopé, des échos imprévisibles… Une cible s’emmêle dans ses pensées et ses actions, perdant 1 jeton et une action par tour pendant 4 tours.</p>
+    effects: []
+    folder: null
+    sort: 400000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.HQMxH7PuQwmosonw'
+  - name: Le chant d’une terre lointaine
+    type: action
+    _id: AqdbYyHyovEiPuD7
+    img: systems/penombre/assets/icons/action.webp
+    system:
+      type: dissonance
+      description: '<p>Maillin instille toute son âme et toute sa sincérité dans cette séquence hallucinée dont ni ses baguettes, ni ses cloches, ni ses adversaires ne sortiront indemnes. Toutes les cibles sont saisies d’un vertige d’effroi : l’Harmonde recèle d’indescriptibles merveilles et d’insondables horreurs qui échappent à leur compréhension. Elles perdent 2 jetons conscience et doivent réussir une action d’âme de difficulté 4 avant de pouvoir agir à nouveau. De plus, chaque Éminence grise doit réussir une action individuelle de clé de difficulté 1, ou être contaminée par la peste de l’âme.</p>'
+    effects: []
+    folder: null
+    sort: 500000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.AqdbYyHyovEiPuD7'
+  - name: Cher confrère…
+    type: intrigue
+    _id: E1nimUd5IoBGRXSx
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Le professeur officiel d’accord reste le psycholune Meruel – un enseignement qu’il a de moins en moins le temps d’assurer, mais qu’il confie avec réticence à Maillin. Leurs philosophies diffèrent radicalement, ce que Jaël déclare pudiquement être « une source de richesse pour notre collège ». Maillin ne restera sans doute pas très longtemps professeur d’accord... comme tous ses prédécesseurs.</p>
+    effects: []
+    folder: null
+    sort: 600000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.E1nimUd5IoBGRXSx'
+  - name: Lucinien
+    type: intrigue
+    _id: CCGvTa2PZhj0GIyD
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Maillin a rejoint le collège du Souffre-jour sur recommandation de Bel-Ennui (voir <em>Le Grimoire des Éminences</em>, p. 282), qui voulait un émissaire auprès d’Agone de Rochronde et un moyen de communiquer avec le collège. Maillin est également chargé par la caravane lucinienne d’entretenir un réseau étendu d’amis et d’alliés accordés à Lorgol et au-delà.</p>
+    effects: []
+    folder: null
+    sort: 700000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.CCGvTa2PZhj0GIyD'
+  - name: Les inspirés
+    type: intrigue
+    _id: 71iIZpIHZH2TfGP7
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: '<p>Maillin n’aime pas du tout les inspirés, mais il doit bien leur reconnaître un talent certain. Quelle vision ! Quelle énergie ! Quelle… inspiration ! Si seulement ils ne gaspillaient pas leurs forces dans cette vaine lutte contre une némésis qu’ils s’inventent pour donner un sens à leur existence ! Maillin a laissé de nombreux ennemis derrière lui, dans les Terres veuves : des inspirés qu’il a utilisés pour de plus « utiles » conquêtes et qui le considèrent comme un félon.</p>'
+    effects: []
+    folder: null
+    sort: 800000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.71iIZpIHZH2TfGP7'
+  - name: Ackbar
+    type: intrigue
+    _id: 5qyxHaVqeNNtouRy
+    img: systems/penombre/assets/icons/intrigue.webp
+    system:
+      description: <p>Maillin terrorise Ackbar depuis ses premiers pas sous l’ombre du souffre-jour (voir <em>Le Premier Cahier Gris, univers, règles et personnages</em>, p. 44). Serait-il lié à l’effacement de sa mémoire ? Et si Ackbar avait autrefois été un inspiré, lui aussi ?</p>
+    effects: []
+    folder: null
+    sort: 900000
+    ownership:
+      default: 0
+    flags: {}
+    _stats: *ref_0
+    _key: '!actors.items!GLijK70viQkjalxs.5qyxHaVqeNNtouRy'
+effects: []
+folder: OKDeY1K5iHqZ115F
+sort: 100000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!actors!GLijK70viQkjalxs'
