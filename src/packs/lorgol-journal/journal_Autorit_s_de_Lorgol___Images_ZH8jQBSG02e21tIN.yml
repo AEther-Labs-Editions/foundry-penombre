@@ -162,15 +162,15 @@ pages:
     _stats: *ref_0
     _key: '!journal.pages!ZH8jQBSG02e21tIN.De3RHmzLpVhCgRoN'
   - sort: 800000
-    name: Podéral d’Emnos
+    name: Podéral d’Emnos, échevin des Mille Tours
     type: image
-    _id: 6WaIMbiIM7f2zkkg
+    _id: V7fnnpgc5Abb7sSv
     system: {}
     title:
       show: false
       level: 1
     image:
-      caption: Podéral d’Emnos
+      caption: Podéral d’Emnos, échevin des Mille Tours
     text:
       format: 1
     video:
@@ -182,7 +182,29 @@ pages:
       default: -1
     flags: {}
     _stats: *ref_0
-    _key: '!journal.pages!ZH8jQBSG02e21tIN.6WaIMbiIM7f2zkkg'
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.V7fnnpgc5Abb7sSv'
+  - sort: 900000
+    name: Sérolène Malegrance, échevin du Doyen
+    type: image
+    _id: RxWbl5KBAEqhtraT
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Sérolène Malegrance, échevin du Doyen
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/serolene_malegrance.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!ZH8jQBSG02e21tIN.RxWbl5KBAEqhtraT'
 folder: ao90V4KHVqk93Fod
 categories: []
 sort: 200000

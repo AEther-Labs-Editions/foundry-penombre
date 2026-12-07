@@ -1,7 +1,7 @@
 name: Le manoir de Rochronde
 type: adversaire
 _id: awGnTe443SB0Bkll
-img: icons/svg/mystery-man.svg
+img: systems/penombre/assets/scenarios/palimpseste-dechire/portraits/le_manoir_de_rochronde.webp
 system:
   description: sa vue, son église, ses gardes et ses vicaires
   details: '<p><strong>Difficulté globale : 25</strong></p><ul><li>Forcer une porte ou une fenêtre : 2.</li><li>Tromper la vigilance d’un garde, ou le vaincre en combat : 2.</li><li>Se défaire d’un chevalier ou d’un vicaire : 3.</li><li>Vaincre le capitaine des gardes : 5.</li></ul><p>Les forces liturges sont très réduites dans le manoir. L’abbé Neuvain n’a aucune compétence magique ou de combat, mais il a à son service deux vicaires expérimentés.</p><p>La garde de Mésume-traître est bien plus conséquente, elle compte huit hommes d’armes dirigés par un capitaine, une sombre brute qui manie son fléau d’armes avec une finesse déroutante (difficulté 5). Deux vassaux de Mésume-traître, des chevaliers constituant une escorte digne de son rang, logent également à l’étage.</p><p><em>Le palimpseste déchiré, p. 126.</em></p>'
@@ -19,7 +19,7 @@ prototypeToken:
   name: Le manoir de Rochronde
   disposition: -1
   texture:
-    src: icons/svg/mystery-man.svg
+    src: systems/penombre/assets/scenarios/palimpseste-dechire/tokens/le_manoir_de_rochronde_token.webp
 items:
   - name: Embuscade
     type: action

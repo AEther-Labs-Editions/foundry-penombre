@@ -118,6 +118,28 @@ pages:
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.EDE9jkKCs8CWDtMq'
   - sort: 600000
+    name: Échylle d’Istremont (Istremont)
+    type: image
+    _id: xuIDFQ0ehIDPjzp1
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Échylle d’Istremont (Istremont)
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/echylle_d_istremont.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!4VUIbpROEAMFN01Q.xuIDFQ0ehIDPjzp1'
+  - sort: 700000
     name: Ekam Lilouvrène des Cinq Falaises (Pennsaline)
     type: image
     _id: OGXVB7wFsRpH9c2q
@@ -139,7 +161,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.OGXVB7wFsRpH9c2q'
-  - sort: 700000
+  - sort: 800000
     name: Ewelf de Rochronde (Rochronde)
     type: image
     _id: ej7EsCH1iFGJiYdG
@@ -161,7 +183,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.ej7EsCH1iFGJiYdG'
-  - sort: 800000
+  - sort: 900000
     name: Gram du Crestoile (Nivolte)
     type: image
     _id: EAtknRC354r6nNA0
@@ -183,7 +205,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.EAtknRC354r6nNA0'
-  - sort: 900000
+  - sort: 1000000
     name: Jan Janérasme d’Esplige (Moscagne)
     type: image
     _id: LqHFncmnU96dFtt6
@@ -205,7 +227,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.LqHFncmnU96dFtt6'
-  - sort: 1000000
+  - sort: 1100000
     name: Lia de Faërens (Faërens)
     type: image
     _id: MDozxyfBBdMHkm1n
@@ -227,7 +249,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.MDozxyfBBdMHkm1n'
-  - sort: 1100000
+  - sort: 1200000
     name: Lil Teriange de Fonstrige (Fonstrige)
     type: image
     _id: 4dUpMkgJy3ZPa5CE
@@ -249,7 +271,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.4dUpMkgJy3ZPa5CE'
-  - sort: 1200000
+  - sort: 1300000
     name: Litiol d’Embrumes (Embrumes)
     type: image
     _id: QwqVf6BfEO5Muiff
@@ -271,7 +293,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.QwqVf6BfEO5Muiff'
-  - sort: 1300000
+  - sort: 1400000
     name: Louverain de Fendange (Fendange)
     type: image
     _id: cCIIR2ap1QesFdNs
@@ -293,7 +315,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.cCIIR2ap1QesFdNs'
-  - sort: 1400000
+  - sort: 1500000
     name: Oregane d’Istremont (Istremont)
     type: image
     _id: Yw3sxeYTZqd42fVL
@@ -315,7 +337,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.Yw3sxeYTZqd42fVL'
-  - sort: 1500000
+  - sort: 1600000
     name: Phénicène de Moughende (Moughende)
     type: image
     _id: RzkSzbcu47aeXdfD
@@ -337,7 +359,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.RzkSzbcu47aeXdfD'
-  - sort: 1600000
+  - sort: 1700000
     name: Silice des Asprets (Essargue)
     type: image
     _id: Hi9kfBwpcalG0YRl
@@ -359,7 +381,7 @@ pages:
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!4VUIbpROEAMFN01Q.Hi9kfBwpcalG0YRl'
-  - sort: 1700000
+  - sort: 1800000
     name: Sisselange d’Ombernacre (Ombernacre)
     type: image
     _id: eWCuKvzT5xkrT61y

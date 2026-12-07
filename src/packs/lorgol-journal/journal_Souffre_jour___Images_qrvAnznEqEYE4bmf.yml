@@ -1,0 +1,215 @@
+name: Souffre-jour - Images
+_id: qrvAnznEqEYE4bmf
+pages:
+  - sort: 100000
+    name: Stratéreine, intendante de la tour du Maître
+    type: image
+    _id: FD1K0sVb9YAd64H8
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Stratéreine, intendante de la tour du Maître
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/stratereine.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: &ref_0
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+      coreVersion: '14.361'
+      systemId: penombre
+      systemVersion: '#{VERSION}#'
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.FD1K0sVb9YAd64H8'
+  - sort: 200000
+    name: Psycholune Meruel
+    type: image
+    _id: bdoecDvw6d1RR4cG
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Psycholune Meruel
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/meruel.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.bdoecDvw6d1RR4cG'
+  - sort: 300000
+    name: Psycholune Clavis
+    type: image
+    _id: DH5b1tCD0F5x2ee2
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Psycholune Clavis
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/clavis.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.DH5b1tCD0F5x2ee2'
+  - sort: 400000
+    name: Psycholune Jaël
+    type: image
+    _id: 4MyappuWTxFF1elo
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Psycholune Jaël
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/jael.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.4MyappuWTxFF1elo'
+  - sort: 500000
+    name: Psycholune Psamathée
+    type: image
+    _id: bju1kp4PRvRsYRMZ
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Psycholune Psamathée
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/psamathee.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.bju1kp4PRvRsYRMZ'
+  - sort: 600000
+    name: Mirka, souris du crépuscule
+    type: image
+    _id: FWeOedz5VkOYkgx5
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Mirka, souris du crépuscule
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/mirka.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.FWeOedz5VkOYkgx5'
+  - sort: 700000
+    name: Anémone, chienne de l’arbre
+    type: image
+    _id: jNAANYD7PaUZJw58
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Anémone, chienne de l’arbre
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/echos-melodiques/portraits/anemone.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.jNAANYD7PaUZJw58'
+  - sort: 800000
+    name: Orchal, professeur obscurantiste
+    type: image
+    _id: NCCWAFhmTxqFZDAs
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Orchal, professeur obscurantiste
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/orchal.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.NCCWAFhmTxqFZDAs'
+  - sort: 900000
+    name: Araknir
+    type: image
+    _id: BeHPWW6UgYOGhOAH
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Araknir
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/portraits/araknir.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.BeHPWW6UgYOGhOAH'
+folder: ao90V4KHVqk93Fod
+categories: []
+sort: 400000
+ownership:
+  default: 0
+flags: {}
+_stats: *ref_0
+_key: '!journal!qrvAnznEqEYE4bmf'
