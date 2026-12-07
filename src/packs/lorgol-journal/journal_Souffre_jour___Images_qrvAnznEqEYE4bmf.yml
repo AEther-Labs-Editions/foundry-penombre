@@ -198,13 +198,35 @@ pages:
     video:
       controls: true
       volume: 0.5
-    src: systems/penombre/assets/portraits/araknir.webp
+    src: systems/penombre/assets/scenarios/lorgol/portraits/araknir.webp
     category: null
     ownership:
       default: -1
     flags: {}
     _stats: *ref_0
     _key: '!journal.pages!qrvAnznEqEYE4bmf.BeHPWW6UgYOGhOAH'
+  - sort: 1000000
+    name: Amertine
+    type: image
+    _id: MRUfJVdasqLrY0PU
+    system: {}
+    title:
+      show: false
+      level: 1
+    image:
+      caption: Amertine
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: systems/penombre/assets/scenarios/lorgol/portraits/amertine.webp
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats: *ref_0
+    _key: '!journal.pages!qrvAnznEqEYE4bmf.MRUfJVdasqLrY0PU'
 folder: ao90V4KHVqk93Fod
 categories: []
 sort: 400000
